@@ -140,7 +140,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "claude-3-5-haiku-20241022",
@@ -156,7 +155,6 @@
     "arena_elo": 1255.3342174061866,
     "arena_rank": 304,
     "arena_votes": 68992,
-    "arena_vision_elo": 1092.0335443550496,
     "aider_pass_rate": 0.617
   },
   {
@@ -180,7 +178,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "claude-3-5-sonnet-20240620",
@@ -195,7 +192,6 @@
     "arena_elo": 1280.914161141646,
     "arena_rank": 282,
     "arena_votes": 82419,
-    "arena_vision_elo": 1120.263348769537,
     "aider_pass_rate": 0.5710000000000001
   },
   {
@@ -221,7 +217,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "claude-3-5-sonnet-20241022",
@@ -237,7 +232,6 @@
     "arena_elo": 1297.8707264013242,
     "arena_rank": 262,
     "arena_votes": 87743,
-    "arena_vision_elo": 1125.4651038019847,
     "aider_pass_rate": 0.6920000000000001
   },
   {
@@ -262,7 +256,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "claude-3-haiku-20240307",
@@ -277,7 +270,6 @@
     "arena_elo": 1194.6744862007881,
     "arena_rank": 332,
     "arena_votes": 117701,
-    "arena_vision_elo": 950.1043838837226,
     "aider_pass_rate": 0.406
   },
   {
@@ -303,7 +295,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "claude-3-opus-20240229",
@@ -318,7 +309,6 @@
     "arena_elo": 1261.9985806896586,
     "arena_rank": 300,
     "arena_votes": 194909,
-    "arena_vision_elo": 1022.8752105409023,
     "aider_pass_rate": 0.534
   },
   {
@@ -344,7 +334,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "claude-3-sonnet-20240229",
@@ -359,7 +348,6 @@
     "arena_elo": 1218.0316910536653,
     "arena_rank": 322,
     "arena_votes": 109284,
-    "arena_vision_elo": 983.868876236673,
     "aider_pass_rate": 0.436
   },
   {
@@ -1000,12 +988,8 @@
     "name": "Phi-3.5-vision-instruct",
     "mmmu": 0.43,
     "sources": {
-      "mmmu": "llmstats",
-      "arena_vision_elo": "arena"
-    },
-    "arena_name": "Phi-3.5 Vision Instruct",
-    "arena_org": "microsoft",
-    "arena_vision_elo": 851.422129016754
+      "mmmu": "llmstats"
+    }
   },
   {
     "slug": "microsoft/phi-4",
@@ -1171,12 +1155,8 @@
       "ifeval": "llmstats",
       "mmlu": "llmstats",
       "math": "llmstats",
-      "human_eval": "llmstats",
-      "arena_vision_elo": "arena"
-    },
-    "arena_name": "Pixtral 12B (2409)",
-    "arena_org": "mistral",
-    "arena_vision_elo": 1008.5226933605132
+      "human_eval": "llmstats"
+    }
   },
   {
     "slug": "mistral/pixtral-large",
@@ -1319,8 +1299,7 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "lb_name": "gpt-4-turbo-2024-04-09",
     "lb_global": 0.5307516666666667,
@@ -1333,8 +1312,7 @@
     "arena_org": "openai",
     "arena_elo": 1271.6858115799066,
     "arena_rank": 290,
-    "arena_votes": 98114,
-    "arena_vision_elo": 1089.8158343887405
+    "arena_votes": 98114
   },
   {
     "slug": "openai/gpt-4o-2024-05-13",
@@ -1355,7 +1333,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "gpt-4o-2024-05-13",
@@ -1370,7 +1347,6 @@
     "arena_elo": 1300.4298397016355,
     "arena_rank": 258,
     "arena_votes": 112881,
-    "arena_vision_elo": 1136.5728465652094,
     "aider_pass_rate": 0.602
   },
   {
@@ -1389,7 +1365,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "gpt-4o-2024-08-06",
@@ -1404,7 +1379,6 @@
     "arena_elo": 1282.5358215560373,
     "arena_rank": 278,
     "arena_votes": 45499,
-    "arena_vision_elo": 1064.502441462418,
     "aider_pass_rate": 0.5710000000000001
   },
   {
@@ -1427,7 +1401,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "lb_name": "gpt-4o-mini-2024-07-18",
@@ -1443,7 +1416,6 @@
     "arena_elo": 1286.3684101081622,
     "arena_rank": 274,
     "arena_votes": 68705,
-    "arena_vision_elo": 1065.5715500163446,
     "aider_pass_rate": 0.406
   },
   {
@@ -1472,7 +1444,6 @@
       "hf_musr": "hf",
       "hf_avg": "hf",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "hf_id": "AIDC-AI/Marco-o1",
@@ -1488,7 +1459,6 @@
     "arena_elo": 1365.8073419165958,
     "arena_rank": 201,
     "arena_votes": 27807,
-    "arena_vision_elo": 1168.3144866863545,
     "aider_pass_rate": 0.654
   },
   {
@@ -1895,8 +1865,7 @@
       "mmlu_pro": "hf",
       "hf_math_lvl5": "hf",
       "hf_musr": "hf",
-      "hf_avg": "hf",
-      "arena_vision_elo": "arena"
+      "hf_avg": "hf"
     },
     "hf_id": "Qwen/Qwen2-VL-72B-Instruct",
     "params_b": 73.406,
@@ -1906,10 +1875,7 @@
     "mmlu_pro": 0.5717253989361702,
     "hf_math_lvl5": 0.34441087613293053,
     "hf_musr": 0.44921875,
-    "hf_avg": 39.53661995549832,
-    "arena_name": "Qwen2-VL-72B",
-    "arena_org": "alibaba",
-    "arena_vision_elo": 1046.890399185955
+    "hf_avg": 39.53661995549832
   },
   {
     "slug": "qwen/qwq-32b-preview",
@@ -20934,8 +20900,7 @@
       "mmlu_pro": "hf",
       "hf_math_lvl5": "hf",
       "hf_musr": "hf",
-      "hf_avg": "hf",
-      "arena_vision_elo": "arena"
+      "hf_avg": "hf"
     },
     "params_b": 8.291,
     "ifeval": 0.4599218961245052,
@@ -20944,10 +20909,7 @@
     "mmlu_pro": 0.40949135638297873,
     "hf_math_lvl5": 0.1986404833836858,
     "hf_musr": 0.4375,
-    "hf_avg": 26.493258763428177,
-    "arena_name": "Qwen2-VL-7B-Instruct",
-    "arena_org": "alibaba",
-    "arena_vision_elo": 989.8627821677279
+    "hf_avg": 26.493258763428177
   },
   {
     "hf_id": "Qwen/Qwen2.5-0.5B",
@@ -65672,15 +65634,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Gemini 1.5 Flash (002)",
     "arena_org": "google",
     "arena_elo": 1286.6480764901598,
     "arena_rank": 273,
-    "arena_votes": 34902,
-    "arena_vision_elo": 1140.5886260434984
+    "arena_votes": 34902
   },
   {
     "name": "gemini-1.5-pro-002",
@@ -65700,7 +65660,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "arena_name": "Gemini 1.5 Pro (002)",
@@ -65708,7 +65667,6 @@
     "arena_elo": 1319.1263414322889,
     "arena_rank": 247,
     "arena_votes": 55606,
-    "arena_vision_elo": 1161.3484743476786,
     "aider_pass_rate": 0.496
   },
   {
@@ -65997,15 +65955,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Gemini 2.0 Flash-Lite Preview (02-05)",
     "arena_org": "google",
     "arena_elo": 1329.5496226507767,
     "arena_rank": 239,
-    "arena_votes": 24955,
-    "arena_vision_elo": 1100.3552420168724
+    "arena_votes": 24955
   },
   {
     "name": "gemini-2.0-flash-thinking-exp-01-21",
@@ -66451,17 +66407,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Gemma 3 27B IT",
     "arena_org": "google",
     "arena_elo": 1357.7723606433321,
     "arena_rank": 209,
-    "arena_votes": 46602,
-    "arena_vision_elo": 1164.438659854818,
-    "arena_factuality_elo": 1379.2248339724124
+    "arena_votes": 46602
   },
   {
     "name": "gemini-2.5-pro-exp-03-25",
@@ -66589,15 +66541,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude 3.7 Sonnet (20250219)",
     "arena_org": "anthropic",
     "arena_elo": 1299.1915308697864,
     "arena_rank": 260,
-    "arena_votes": 42544,
-    "arena_vision_elo": 1150.7931190299878
+    "arena_votes": 42544
   },
   {
     "name": "command-a-03-2025",
@@ -66618,15 +66568,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Command A (03-2025)",
     "arena_org": "cohere",
     "arena_elo": 1330.854872056132,
     "arena_rank": 236,
-    "arena_votes": 55647,
-    "arena_factuality_elo": 1362.5948993558611
+    "arena_votes": 55647
   },
   {
     "name": "gemini-1.5-flash-8b-001",
@@ -66645,15 +66593,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Gemini 1.5 Flash-8B (001)",
     "arena_org": "google",
     "arena_elo": 1225.8504444205382,
     "arena_rank": 318,
-    "arena_votes": 35558,
-    "arena_vision_elo": 1044.0478537921051
+    "arena_votes": 35558
   },
   {
     "name": "gemini-2.0-flash-001",
@@ -66672,15 +66618,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Gemini 2.0 Flash (001)",
     "arena_org": "google",
     "arena_elo": 1354.1293851307069,
     "arena_rank": 213,
-    "arena_votes": 43415,
-    "arena_vision_elo": 1157.852713714052
+    "arena_votes": 43415
   },
   {
     "name": "gemini-2.0-flash-lite-001",
@@ -66772,15 +66716,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-4.5 Preview (2025-02-27)",
     "arena_org": "openai",
     "arena_elo": 1417.3533060585564,
     "arena_rank": 130,
-    "arena_votes": 14547,
-    "arena_vision_elo": 1194.8385136692773
+    "arena_votes": 14547
   },
   {
     "name": "llama-4-maverick-17b-128e-instruct",
@@ -66799,15 +66741,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Llama 4 Maverick 17B 128E Instruct",
     "arena_org": "meta",
     "arena_elo": 1287.2489017527905,
     "arena_rank": 271,
-    "arena_votes": 39384,
-    "arena_vision_elo": 1141.6495942342433
+    "arena_votes": 39384
   },
   {
     "name": "grok-3-beta",
@@ -66870,17 +66810,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-4.1 (2025-04-14)",
     "arena_org": "openai",
     "arena_elo": 1382.8886810920928,
     "arena_rank": 182,
-    "arena_votes": 50211,
-    "arena_vision_elo": 1210.5752626573142,
-    "arena_factuality_elo": 1407.4680970595825
+    "arena_votes": 50211
   },
   {
     "name": "gpt-4.1-mini-2025-04-14",
@@ -66901,15 +66837,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-4.1 mini (2025-04-14)",
     "arena_org": "openai",
     "arena_elo": 1340.3796241251016,
     "arena_rank": 222,
-    "arena_votes": 38649,
-    "arena_vision_elo": 1181.408396377651
+    "arena_votes": 38649
   },
   {
     "name": "gpt-4.1-nano-2025-04-14",
@@ -66930,15 +66864,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-4.1 nano (2025-04-14)",
     "arena_org": "openai",
     "arena_elo": 1284.7522598307228,
     "arena_rank": 275,
-    "arena_votes": 6103,
-    "arena_vision_elo": 1063.184621154918
+    "arena_votes": 6103
   },
   {
     "name": "o3-2025-04-16-high",
@@ -67403,17 +67335,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Sonnet 4.5 (20250929)",
     "arena_org": "anthropic",
     "arena_elo": 1438.477652002522,
     "arena_rank": 83,
-    "arena_votes": 81948,
-    "arena_webdev_elo": 1385.035391221962,
-    "arena_factuality_elo": 1448.6660322320065
+    "arena_votes": 81948
   },
   {
     "name": "deepseek-v3.1-terminus",
@@ -67524,17 +67452,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Gemini 2.5 Flash Preview (09-2025)",
     "arena_org": "google",
     "arena_elo": 1406.5192652059213,
     "arena_rank": 153,
-    "arena_votes": 32835,
-    "arena_vision_elo": 1252.9283412766272,
-    "arena_factuality_elo": 1424.2170461303924
+    "arena_votes": 32835
   },
   {
     "name": "gemini-2.5-pro-06-05",
@@ -67603,15 +67527,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GLM-4.5-Air",
     "arena_org": "zai",
     "arena_elo": 1383.6439546081804,
     "arena_rank": 181,
-    "arena_votes": 30590,
-    "arena_factuality_elo": 1394.03116457369
+    "arena_votes": 30590
   },
   {
     "name": "glm-4.6",
@@ -67632,17 +67554,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GLM-4.6",
     "arena_org": "zai",
     "arena_elo": 1440.203936819952,
     "arena_rank": 81,
-    "arena_votes": 35630,
-    "arena_webdev_elo": 1342.229366381594,
-    "arena_factuality_elo": 1446.9732802143585
+    "arena_votes": 35630
   },
   {
     "name": "gpt-5",
@@ -67705,17 +67623,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5 (High)",
     "arena_org": "openai",
     "arena_elo": 1406.3896633186505,
     "arena_rank": 154,
-    "arena_votes": 31621,
-    "arena_vision_elo": 1207.9551672507496,
-    "arena_factuality_elo": 1420.4707868137257
+    "arena_votes": 31621
   },
   {
     "name": "gpt-5-low",
@@ -67778,17 +67692,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5 mini (High)",
     "arena_org": "openai",
     "arena_elo": 1373.562346831112,
     "arena_rank": 190,
-    "arena_votes": 26691,
-    "arena_vision_elo": 1202.5788638486074,
-    "arena_factuality_elo": 1394.188611956151
+    "arena_votes": 26691
   },
   {
     "name": "gpt-5-mini-low",
@@ -67893,15 +67803,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5 nano (High)",
     "arena_org": "openai",
     "arena_elo": 1320.0488775635306,
     "arena_rank": 243,
-    "arena_votes": 8116,
-    "arena_vision_elo": 1159.1579237124995
+    "arena_votes": 8116
   },
   {
     "name": "gpt-5-nano-low",
@@ -67964,17 +67872,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5 Chat",
     "arena_org": "openai",
     "arena_elo": 1403.454739328578,
     "arena_rank": 157,
-    "arena_votes": 31092,
-    "arena_vision_elo": 1231.888246607647,
-    "arena_factuality_elo": 1421.9326652220468
+    "arena_votes": 31092
   },
   {
     "name": "gpt-oss-120b",
@@ -67995,15 +67899,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "gpt-oss-120b",
     "arena_org": "openai",
     "arena_elo": 1365.4182057796147,
     "arena_rank": 202,
-    "arena_votes": 30104,
-    "arena_factuality_elo": 1384.844708195449
+    "arena_votes": 30104
   },
   {
     "name": "grok-4-0709",
@@ -68024,17 +67926,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Grok 4 (0709)",
     "arena_org": "xai",
     "arena_elo": 1411.4031267375208,
     "arena_rank": 146,
-    "arena_votes": 39568,
-    "arena_vision_elo": 1210.2688649570596,
-    "arena_factuality_elo": 1417.9550952086342
+    "arena_votes": 39568
   },
   {
     "name": "grok-code-fast-1-0825",
@@ -68097,15 +67995,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Qwen3-235B-A22B-Instruct (2507)",
     "arena_org": "alibaba",
     "arena_elo": 1419.2060418628157,
     "arena_rank": 126,
-    "arena_votes": 97518,
-    "arena_factuality_elo": 1430.8956597807853
+    "arena_votes": 97518
   },
   {
     "name": "qwen3-235b-a22b-thinking-2507",
@@ -68153,17 +68049,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Qwen3-Coder-480B-A35B-Instruct",
     "arena_org": "alibaba",
     "arena_elo": 1356.4470553026013,
     "arena_rank": 211,
-    "arena_votes": 25143,
-    "arena_webdev_elo": 1274.558212963898,
-    "arena_factuality_elo": 1400.2358550787399
+    "arena_votes": 25143
   },
   {
     "name": "qwen3-max-2025-09-23",
@@ -68211,15 +68103,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Qwen3-Next-80B-A3B-Instruct",
     "arena_org": "alibaba",
     "arena_elo": 1417.2175684222702,
     "arena_rank": 131,
-    "arena_votes": 22670,
-    "arena_factuality_elo": 1418.6666994795974
+    "arena_votes": 22670
   },
   {
     "name": "qwen3-next-80b-a3b",
@@ -68267,17 +68157,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Haiku 4.5 (20251001)",
     "arena_org": "anthropic",
     "arena_elo": 1396.5372707307115,
     "arena_rank": 169,
-    "arena_votes": 153535,
-    "arena_webdev_elo": 1330.1888255831095,
-    "arena_factuality_elo": 1418.224843700757
+    "arena_votes": 153535
   },
   {
     "name": "deepseek-v3.2-exp",
@@ -68298,17 +68184,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "DeepSeek-V3.2-Exp",
     "arena_org": "deepseek",
     "arena_elo": 1422.3704529873248,
     "arena_rank": 115,
-    "arena_votes": 11945,
-    "arena_webdev_elo": 1271.9670638967157,
-    "arena_factuality_elo": 1436.2005602609943
+    "arena_votes": 11945
   },
   {
     "name": "minimax-m2",
@@ -68329,17 +68211,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "MiniMax-M2",
     "arena_org": "minimax",
     "arena_elo": 1340.1335904864088,
     "arena_rank": 224,
-    "arena_votes": 6826,
-    "arena_webdev_elo": 1299.192291157167,
-    "arena_factuality_elo": 1359.6468475961003
+    "arena_votes": 6826
   },
   {
     "name": "kimi-k2",
@@ -68464,12 +68342,8 @@
       "lb_math": "livebench",
       "lb_language": "livebench",
       "lb_if": "livebench",
-      "lb_data_analysis": "livebench",
-      "arena_webdev_elo": "arena"
-    },
-    "arena_name": "GPT-5.1-Codex",
-    "arena_org": "openai",
-    "arena_webdev_elo": 1338.2273403109855
+      "lb_data_analysis": "livebench"
+    }
   },
   {
     "name": "gpt-5.1-codex-mini",
@@ -68489,12 +68363,8 @@
       "lb_math": "livebench",
       "lb_language": "livebench",
       "lb_if": "livebench",
-      "lb_data_analysis": "livebench",
-      "arena_webdev_elo": "arena"
-    },
-    "arena_name": "GPT-5.1-Codex-Mini",
-    "arena_org": "openai",
-    "arena_webdev_elo": 1244.0364972719983
+      "lb_data_analysis": "livebench"
+    }
   },
   {
     "name": "gemini-3-pro-preview-11-2025-high",
@@ -68578,19 +68448,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Grok 4.1 Fast (Reasoning)",
     "arena_org": "xai",
     "arena_elo": 1408.3350237902769,
     "arena_rank": 150,
-    "arena_votes": 57016,
-    "arena_webdev_elo": 1241.7095212673648,
-    "arena_vision_elo": 1201.4725762530384,
-    "arena_factuality_elo": 1413.7645697123555
+    "arena_votes": 57016
   },
   {
     "name": "claude-opus-4-5-20251101",
@@ -68611,17 +68475,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Opus 4.5 (20251101)",
     "arena_org": "anthropic",
     "arena_elo": 1450.7860585038393,
     "arena_rank": 56,
-    "arena_votes": 72158,
-    "arena_webdev_elo": 1468.978350755302,
-    "arena_factuality_elo": 1459.1353649689954
+    "arena_votes": 72158
   },
   {
     "name": "deepseek-v3.2",
@@ -68642,17 +68502,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "DeepSeek-V3.2",
     "arena_org": "deepseek",
     "arena_elo": 1424.5388349278196,
     "arena_rank": 110,
-    "arena_votes": 47709,
-    "arena_webdev_elo": 1325.9091428377064,
-    "arena_factuality_elo": 1436.739863701929
+    "arena_votes": 47709
   },
   {
     "name": "deepseek-v3.2-speciale",
@@ -68757,17 +68613,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GLM-4.6V",
     "arena_org": "zai",
     "arena_elo": 1376.2980775754181,
     "arena_rank": 188,
-    "arena_votes": 2822,
-    "arena_vision_elo": 1163.0439009218503,
-    "arena_factuality_elo": 1391.079472109972
+    "arena_votes": 2822
   },
   {
     "name": "gpt-5.1-2025-11-13-low",
@@ -68977,17 +68829,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GLM-4.7",
     "arena_org": "zai",
     "arena_elo": 1435.3938966393475,
     "arena_rank": 91,
-    "arena_votes": 12151,
-    "arena_webdev_elo": 1435.9839757254354,
-    "arena_factuality_elo": 1443.8873838373647
+    "arena_votes": 12151
   },
   {
     "name": "arcee-trinity-large-preview",
@@ -69029,19 +68877,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Opus 4.6",
     "arena_org": "anthropic",
     "arena_elo": 1496.7892465167702,
     "arena_rank": 12,
-    "arena_votes": 88895,
-    "arena_webdev_elo": 1536.7681916416298,
-    "arena_vision_elo": 1312.0396735658455,
-    "arena_factuality_elo": 1488.2907366545955
+    "arena_votes": 88895
   },
   {
     "name": "claude-sonnet-4-6",
@@ -69062,19 +68904,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Sonnet 4.6",
     "arena_org": "anthropic",
     "arena_elo": 1457.7215755989687,
     "arena_rank": 47,
-    "arena_votes": 69770,
-    "arena_webdev_elo": 1522.0912979656835,
-    "arena_vision_elo": 1282.6131971098434,
-    "arena_factuality_elo": 1460.8363635409357
+    "arena_votes": 69770
   },
   {
     "name": "claude-opus-4-7",
@@ -69095,21 +68931,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Opus 4.7",
     "arena_org": "anthropic",
     "arena_elo": 1483.3737608184583,
     "arena_rank": 20,
-    "arena_votes": 65114,
-    "arena_webdev_elo": 1555.6849657830303,
-    "arena_vision_elo": 1317.6223043228563,
-    "arena_factuality_elo": 1476.1145654123645,
-    "arena_search_elo": 1230.0219909687
+    "arena_votes": 65114
   },
   {
     "name": "claude-opus-4-7-xhigh-effort",
@@ -69151,21 +68979,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Claude Opus 4.8",
     "arena_org": "anthropic",
     "arena_elo": 1453.552603788391,
     "arena_rank": 51,
-    "arena_votes": 63891,
-    "arena_webdev_elo": 1536.2505578234648,
-    "arena_vision_elo": 1287.8946451254812,
-    "arena_factuality_elo": 1464.5925214798456,
-    "arena_search_elo": 1202.3499647466758
+    "arena_votes": 63891
   },
   {
     "name": "claude-opus-4-8-xhigh-effort",
@@ -69208,8 +69028,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "DeepSeek-V4-Pro",
@@ -69217,8 +69035,6 @@
     "arena_elo": 1451.3484307730323,
     "arena_rank": 53,
     "arena_votes": 56644,
-    "arena_webdev_elo": 1448.6637071674877,
-    "arena_factuality_elo": 1455.047911751779,
     "sb_score": 50.1,
     "sb_lift": 23.2
   },
@@ -69242,7 +69058,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "DeepSeek-V4-Flash",
@@ -69250,7 +69065,6 @@
     "arena_elo": 1431.8089451323121,
     "arena_rank": 95,
     "arena_votes": 51186,
-    "arena_factuality_elo": 1439.0468801805182,
     "sb_score": 44.7,
     "sb_lift": 17.2
   },
@@ -69337,9 +69151,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "Gemini 3.5 Flash (High)",
@@ -69347,9 +69158,6 @@
     "arena_elo": 1482.809520861872,
     "arena_rank": 21,
     "arena_votes": 47406,
-    "arena_webdev_elo": 1499.8123240915127,
-    "arena_vision_elo": 1307.1567174823451,
-    "arena_factuality_elo": 1478.35465782533,
     "sb_score": 48.2,
     "sb_lift": 7.1
   },
@@ -69393,17 +69201,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GLM-5",
     "arena_org": "zai",
     "arena_elo": 1445.928085943252,
     "arena_rank": 64,
-    "arena_votes": 28916,
-    "arena_webdev_elo": 1434.9737459032192,
-    "arena_factuality_elo": 1451.8046565225914
+    "arena_votes": 28916
   },
   {
     "name": "glm-5v-turbo",
@@ -69446,8 +69250,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "GLM-5.1",
@@ -69455,8 +69257,6 @@
     "arena_elo": 1462.2808759079671,
     "arena_rank": 43,
     "arena_votes": 66739,
-    "arena_webdev_elo": 1508.2506730375035,
-    "arena_factuality_elo": 1455.9882120229588,
     "sb_score": 58.4,
     "sb_lift": 25.7
   },
@@ -69478,12 +69278,8 @@
       "lb_math": "livebench",
       "lb_language": "livebench",
       "lb_if": "livebench",
-      "lb_data_analysis": "livebench",
-      "arena_webdev_elo": "arena"
-    },
-    "arena_name": "GPT-5.2-Codex",
-    "arena_org": "openai",
-    "arena_webdev_elo": 1338.9115508626196
+      "lb_data_analysis": "livebench"
+    }
   },
   {
     "name": "gpt-5.3-codex-high",
@@ -69567,17 +69363,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5.4 (High)",
     "arena_org": "openai",
     "arena_elo": 1468.83336677016,
     "arena_rank": 37,
-    "arena_votes": 63892,
-    "arena_vision_elo": 1300.6349429713193,
-    "arena_factuality_elo": 1484.3168446885636
+    "arena_votes": 63892
   },
   {
     "name": "gpt-5.4-xhigh",
@@ -69643,19 +69435,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5.4 mini (High)",
     "arena_org": "openai",
     "arena_elo": 1411.5727261188408,
     "arena_rank": 145,
-    "arena_votes": 62577,
-    "arena_webdev_elo": 1397.9508214638408,
-    "arena_vision_elo": 1244.6328701535317,
-    "arena_factuality_elo": 1446.3662778135856
+    "arena_votes": 62577
   },
   {
     "name": "gpt-5.4-mini-low",
@@ -69760,17 +69546,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5.4 nano (High)",
     "arena_org": "openai",
     "arena_elo": 1371.9275534913763,
     "arena_rank": 192,
-    "arena_votes": 61458,
-    "arena_vision_elo": 1195.3206443365007,
-    "arena_factuality_elo": 1416.1610908958432
+    "arena_votes": 61458
   },
   {
     "name": "gpt-5.4-nano-low",
@@ -69855,8 +69637,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "GPT-5.5 (High)",
@@ -69864,8 +69644,6 @@
     "arena_elo": 1470.9784998199061,
     "arena_rank": 34,
     "arena_votes": 68052,
-    "arena_vision_elo": 1295.0580998221387,
-    "arena_factuality_elo": 1485.3283163869417,
     "sb_score": 67.3,
     "sb_lift": 15.8
   },
@@ -69973,10 +69751,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "Grok 4.3",
@@ -69984,10 +69758,6 @@
     "arena_elo": 1396.8269360191211,
     "arena_rank": 168,
     "arena_votes": 69922,
-    "arena_webdev_elo": 1357.649617011953,
-    "arena_vision_elo": 1227.9474267569894,
-    "arena_factuality_elo": 1426.362678720315,
-    "arena_search_elo": 1166.1481949623937,
     "sb_score": 41.7,
     "sb_lift": 18.8
   },
@@ -70011,9 +69781,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "ocr_omnidoc": "omnidocbench"
     },
     "arena_name": "Kimi K2.5 (Thinking)",
@@ -70021,9 +69788,6 @@
     "arena_elo": 1444.702539532534,
     "arena_rank": 68,
     "arena_votes": 73597,
-    "arena_webdev_elo": 1436.6039977038533,
-    "arena_vision_elo": 1269.3249045430744,
-    "arena_factuality_elo": 1444.9552241053839,
     "ocr_omnidoc": 84.53
   },
   {
@@ -70046,9 +69810,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "Kimi K2.6",
@@ -70056,9 +69817,6 @@
     "arena_elo": 1455.5167084970335,
     "arena_rank": 49,
     "arena_votes": 39419,
-    "arena_webdev_elo": 1509.2200789730389,
-    "arena_vision_elo": 1282.2479797961546,
-    "arena_factuality_elo": 1456.4859333765853,
     "sb_score": 54,
     "sb_lift": 20.6
   },
@@ -70081,17 +69839,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "MiniMax-M2.5",
     "arena_org": "minimax",
     "arena_elo": 1359.3259625322498,
     "arena_rank": 208,
-    "arena_votes": 42349,
-    "arena_webdev_elo": 1385.9646492707407,
-    "arena_factuality_elo": 1385.010920781189
+    "arena_votes": 42349
   },
   {
     "name": "mimo-v2-pro",
@@ -70112,17 +69866,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "MiMo-V2-Pro",
     "arena_org": "xiaomi",
     "arena_elo": 1436.347477022373,
     "arena_rank": 88,
-    "arena_votes": 25142,
-    "arena_webdev_elo": 1434.7626092345854,
-    "arena_factuality_elo": 1443.781121894147
+    "arena_votes": 25142
   },
   {
     "name": "minimax-m2.7",
@@ -70144,8 +69894,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "MiniMax-M2.7",
@@ -70153,8 +69901,6 @@
     "arena_elo": 1404.5986195036721,
     "arena_rank": 156,
     "arena_votes": 89144,
-    "arena_webdev_elo": 1398.2987162056909,
-    "arena_factuality_elo": 1421.845970451888,
     "sb_score": 34.9,
     "sb_lift": 16.8
   },
@@ -70198,17 +69944,13 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "Qwen3.6-Plus",
     "arena_org": "alibaba",
     "arena_elo": 1436.1250625313428,
     "arena_rank": 90,
-    "arena_votes": 47420,
-    "arena_webdev_elo": 1461.87251019634,
-    "arena_factuality_elo": 1437.4958457136656
+    "arena_votes": 47420
   },
   {
     "name": "qwen3.6-27b",
@@ -70270,12 +70012,8 @@
       "lb_math": "livebench",
       "lb_language": "livebench",
       "lb_if": "livebench",
-      "lb_data_analysis": "livebench",
-      "arena_agent_score": "arena"
-    },
-    "arena_name": "Qwen3.7-Max",
-    "arena_org": "alibaba",
-    "arena_agent_score": -0.1088581738379565
+      "lb_data_analysis": "livebench"
+    }
   },
   {
     "name": "minimax-m3",
@@ -70297,10 +70035,6 @@
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena",
       "sb_score": "skillsbench"
     },
     "arena_name": "MiniMax-M3",
@@ -70308,10 +70042,6 @@
     "arena_elo": 1426.2467490898684,
     "arena_rank": 104,
     "arena_votes": 77768,
-    "arena_webdev_elo": 1483.7741583124443,
-    "arena_vision_elo": 1248.4418013736254,
-    "arena_factuality_elo": 1432.9635156959614,
-    "arena_agent_score": -0.13359322352834074,
     "sb_score": 53,
     "sb_lift": 23.3
   },
@@ -70417,12 +70147,8 @@
       "lb_math": "livebench",
       "lb_language": "livebench",
       "lb_if": "livebench",
-      "lb_data_analysis": "livebench",
-      "arena_webdev_elo": "arena"
-    },
-    "arena_name": "Kimi K2.7 Code",
-    "arena_org": "moonshot",
-    "arena_webdev_elo": 1474.6628395386692
+      "lb_data_analysis": "livebench"
+    }
   },
   {
     "name": "glm-5.2",
@@ -70485,356 +70211,222 @@
       "lb_language": "livebench",
       "lb_if": "livebench",
       "lb_data_analysis": "livebench",
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_name": "GPT-5.5",
     "arena_org": "openai",
     "arena_elo": 1466.2337221100247,
     "arena_rank": 39,
-    "arena_votes": 69649,
-    "arena_vision_elo": 1296.043189783949,
-    "arena_factuality_elo": 1481.3897323533774
+    "arena_votes": 69649
   },
   {
     "name": "Gemini 4 Carbon (High)",
     "arena_name": "Gemini 4 Carbon (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1538.8733656178997,
     "arena_rank": 1,
-    "arena_votes": 4255,
-    "arena_webdev_elo": 1759.7309907573951,
-    "arena_factuality_elo": 1521.9053369529909,
-    "arena_agent_score": 0.2039238726214928
+    "arena_votes": 4255
   },
   {
     "name": "Gemini 4 Argon (High)",
     "arena_name": "Gemini 4 Argon (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1527.6707454486746,
     "arena_rank": 2,
-    "arena_votes": 28856,
-    "arena_webdev_elo": 1681.766496103535,
-    "arena_factuality_elo": 1492.881886913458,
-    "arena_agent_score": 0.13019713934766547
+    "arena_votes": 28856
   },
   {
     "name": "Gemini 4 Neon (High)",
     "arena_name": "Gemini 4 Neon (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1522.8896905416118,
     "arena_rank": 3,
-    "arena_votes": 5611,
-    "arena_factuality_elo": 1509.4267855571368
+    "arena_votes": 5611
   },
   {
     "name": "Claude Opus 5.5 (High)",
     "arena_name": "Claude Opus 5.5 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1514.1182801107798,
     "arena_rank": 4,
-    "arena_votes": 18959,
-    "arena_vision_elo": 1320.7307133518605,
-    "arena_factuality_elo": 1505.4799454729668,
-    "arena_agent_score": 0.17583876435403695
+    "arena_votes": 18959
   },
   {
     "name": "Claude Fable 5.1 (Max)",
     "arena_name": "Claude Fable 5.1 (Max)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1511.7703155455783,
     "arena_rank": 5,
-    "arena_votes": 22920,
-    "arena_webdev_elo": 1742.1599189588715,
-    "arena_vision_elo": 1320.7956540336118,
-    "arena_factuality_elo": 1497.8417364303625,
-    "arena_agent_score": 0.1713554510353644
+    "arena_votes": 22920
   },
   {
     "name": "Claude Opus 5 (Max)",
     "arena_name": "Claude Opus 5 (Max)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1506.1795360065344,
     "arena_rank": 6,
-    "arena_votes": 35495,
-    "arena_webdev_elo": 1691.7141432860717,
-    "arena_factuality_elo": 1487.651302868293,
-    "arena_agent_score": 0.07613355753885648
+    "arena_votes": 35495
   },
   {
     "name": "Muse Wonder (Max)",
     "arena_name": "Muse Wonder (Max)",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1503.6619735295121,
     "arena_rank": 7,
-    "arena_votes": 17102,
-    "arena_webdev_elo": 1643.8922825294674,
-    "arena_factuality_elo": 1493.968521164708,
-    "arena_agent_score": 0.004009731326792732
+    "arena_votes": 17102
   },
   {
     "name": "Claude Opus 5 (High)",
     "arena_name": "Claude Opus 5 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1502.1947940909968,
     "arena_rank": 8,
-    "arena_votes": 73350,
-    "arena_webdev_elo": 1656.3632093245124,
-    "arena_vision_elo": 1316.9776265986848,
-    "arena_factuality_elo": 1477.6151222771425,
-    "arena_search_elo": 1238.3248467480798
+    "arena_votes": 73350
   },
   {
     "name": "Gemini 4 Hydrogen (High)",
     "arena_name": "Gemini 4 Hydrogen (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1502.1451228167848,
     "arena_rank": 9,
-    "arena_votes": 4737,
-    "arena_factuality_elo": 1494.0717593060203
+    "arena_votes": 4737
   },
   {
     "name": "Claude Opus 4.6 (High)",
     "arena_name": "Claude Opus 4.6 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1501.5275016749329,
     "arena_rank": 10,
-    "arena_votes": 84109,
-    "arena_webdev_elo": 1546.560752907222,
-    "arena_vision_elo": 1315.1345004427114,
-    "arena_factuality_elo": 1492.7669386681855
+    "arena_votes": 84109
   },
   {
     "name": "Gemini 3.8 Flash (High)",
     "arena_name": "Gemini 3.8 Flash (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1500.8803494450558,
     "arena_rank": 11,
-    "arena_votes": 76031,
-    "arena_webdev_elo": 1583.275745445904,
-    "arena_vision_elo": 1315.6528527589803,
-    "arena_factuality_elo": 1468.8450337286697,
-    "arena_agent_score": 0.01874762712761731
+    "arena_votes": 76031
   },
   {
     "name": "Muse Spark 1.3 (Max)",
     "arena_name": "Muse Spark 1.3 (Max)",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1492.9022275319262,
     "arena_rank": 13,
-    "arena_votes": 31093,
-    "arena_webdev_elo": 1651.3017607032036,
-    "arena_vision_elo": 1304.999862584843,
-    "arena_factuality_elo": 1480.663698380954,
-    "arena_agent_score": 0.0094385443584761
+    "arena_votes": 31093
   },
   {
     "name": "MiMo-V2.6-Pro",
     "arena_name": "MiMo-V2.6-Pro",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1492.8697235495856,
     "arena_rank": 14,
-    "arena_votes": 4047,
-    "arena_webdev_elo": 1623.8966055039832,
-    "arena_vision_elo": 1265.4847474729388,
-    "arena_factuality_elo": 1485.9209630727498,
-    "arena_agent_score": 0.001832644716786954
+    "arena_votes": 4047
   },
   {
     "name": "Claude Fable 5 (High)",
     "arena_name": "Claude Fable 5 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1491.7552175389037,
     "arena_rank": 15,
-    "arena_votes": 45277,
-    "arena_webdev_elo": 1625.319919719885,
-    "arena_vision_elo": 1325.699905249576,
-    "arena_factuality_elo": 1483.2531978439524,
-    "arena_search_elo": 1227.7499976567312,
-    "arena_agent_score": 0.0738743298786609
+    "arena_votes": 45277
   },
   {
     "name": "Claude Opus 4.7 (High)",
     "arena_name": "Claude Opus 4.7 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1489.8288192461714,
     "arena_rank": 16,
-    "arena_votes": 64030,
-    "arena_webdev_elo": 1557.4121447101843,
-    "arena_vision_elo": 1313.7207603783445,
-    "arena_factuality_elo": 1478.1140335517994
+    "arena_votes": 64030
   },
   {
     "name": "Gemini 3.7 Flash (High)",
     "arena_name": "Gemini 3.7 Flash (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1489.1400216744582,
     "arena_rank": 17,
-    "arena_votes": 33059,
-    "arena_webdev_elo": 1588.3520378173014,
-    "arena_vision_elo": 1313.8911868163168,
-    "arena_factuality_elo": 1476.0249171031983,
-    "arena_agent_score": -0.042716289600617366
+    "arena_votes": 33059
   },
   {
     "name": "Qwen3.8-Max",
     "arena_name": "Qwen3.8-Max",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1484.9138435273762,
     "arena_rank": 18,
-    "arena_votes": 41147,
-    "arena_webdev_elo": 1670.5874613989772,
-    "arena_vision_elo": 1307.4658939338228,
-    "arena_factuality_elo": 1473.1540495330169,
-    "arena_search_elo": 1260.9194557612757,
-    "arena_agent_score": -0.012132675640461763
+    "arena_votes": 41147
   },
   {
     "name": "Muse Spark 1.2 (xHigh)",
     "arena_name": "Muse Spark 1.2 (xHigh)",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1483.5168032483698,
     "arena_rank": 19,
-    "arena_votes": 18973,
-    "arena_webdev_elo": 1533.477272726796,
-    "arena_vision_elo": 1303.9584316284586,
-    "arena_factuality_elo": 1479.3658065949403,
-    "arena_agent_score": -0.12096216072158064
+    "arena_votes": 18973
   },
   {
     "name": "Gemini 3.1 Pro Preview",
     "arena_name": "Gemini 3.1 Pro Preview",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1480.0053904777624,
     "arena_rank": 22,
-    "arena_votes": 131773,
-    "arena_webdev_elo": 1446.4699209111643,
-    "arena_vision_elo": 1296.3682151430692,
-    "arena_factuality_elo": 1471.5734974100144,
-    "arena_agent_score": -0.06154284090062272
+    "arena_votes": 131773
   },
   {
     "name": "Gemini 3 Pro",
@@ -70842,17 +70434,11 @@
     "arena_org": "google",
     "sources": {
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "ocr_omnidoc": "omnidocbench"
     },
     "arena_elo": 1479.731647527069,
     "arena_rank": 23,
     "arena_votes": 41794,
-    "arena_webdev_elo": 1441.434169622132,
-    "arena_vision_elo": 1304.5236614219743,
-    "arena_factuality_elo": 1481.620209426565,
     "ocr_omnidoc": 92.91
   },
   {
@@ -70860,213 +70446,143 @@
     "arena_name": "Gemini 3.6 Flash (High)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1479.2971128164313,
     "arena_rank": 24,
-    "arena_votes": 35239,
-    "arena_webdev_elo": 1537.8623121802357,
-    "arena_vision_elo": 1296.817732418164,
-    "arena_factuality_elo": 1472.0575453880092
+    "arena_votes": 35239
   },
   {
     "name": "Muse Spark 1.1",
     "arena_name": "Muse Spark 1.1",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1479.180123692261,
     "arena_rank": 25,
-    "arena_votes": 45294,
-    "arena_webdev_elo": 1541.595309749867,
-    "arena_vision_elo": 1290.8693404067637,
-    "arena_factuality_elo": 1463.728228628276,
-    "arena_agent_score": -0.12277307740861475
+    "arena_votes": 45294
   },
   {
     "name": "Gemini 3.5 Flash (Medium)",
     "arena_name": "Gemini 3.5 Flash (Medium)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1477.722342835811,
     "arena_rank": 26,
-    "arena_votes": 46115,
-    "arena_webdev_elo": 1490.7682862458196,
-    "arena_vision_elo": 1305.8951937667887,
-    "arena_factuality_elo": 1467.1568785910802
+    "arena_votes": 46115
   },
   {
     "name": "Claude Fable 5.2 (Max)",
     "arena_name": "Claude Fable 5.2 (Max)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1477.2239486461922,
     "arena_rank": 27,
-    "arena_votes": 5842,
-    "arena_vision_elo": 1309.695572669412,
-    "arena_factuality_elo": 1483.2240789317002,
-    "arena_agent_score": 0.3309148833438081
+    "arena_votes": 5842
   },
   {
     "name": "Kimi K3 (Max)",
     "arena_name": "Kimi K3 (Max)",
     "arena_org": "moonshot",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1474.7761478917705,
     "arena_rank": 28,
-    "arena_votes": 45111,
-    "arena_webdev_elo": 1659.770505097859,
-    "arena_factuality_elo": 1470.2602718676303,
-    "arena_agent_score": -0.00701175634379987
+    "arena_votes": 45111
   },
   {
     "name": "Qwen3.7-Max-Preview",
     "arena_name": "Qwen3.7-Max-Preview",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1474.7500247810021,
     "arena_rank": 29,
-    "arena_votes": 3888,
-    "arena_factuality_elo": 1479.72777256486
+    "arena_votes": 3888
   },
   {
     "name": "GLM-5.3 (Max)",
     "arena_name": "GLM-5.3 (Max)",
     "arena_org": "zai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1474.5716420587655,
     "arena_rank": 30,
-    "arena_votes": 35486,
-    "arena_webdev_elo": 1622.6444680407992,
-    "arena_factuality_elo": 1467.8455246102844,
-    "arena_agent_score": -0.004668491434413412
+    "arena_votes": 35486
   },
   {
     "name": "Muse Spark",
     "arena_name": "Muse Spark",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1474.4183824908168,
     "arena_rank": 31,
-    "arena_votes": 13959,
-    "arena_vision_elo": 1305.730467967611,
-    "arena_factuality_elo": 1468.2450977018723
+    "arena_votes": 13959
   },
   {
     "name": "GLM-5.3-Flash",
     "arena_name": "GLM-5.3-Flash",
     "arena_org": "zai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1471.739804277805,
     "arena_rank": 32,
-    "arena_votes": 57426,
-    "arena_webdev_elo": 1612.5947477255938,
-    "arena_vision_elo": 1296.3732509368374,
-    "arena_factuality_elo": 1461.0603338606923,
-    "arena_agent_score": -0.05465970802039918
+    "arena_votes": 57426
   },
   {
     "name": "Qwen3.5-Max-Preview",
     "arena_name": "Qwen3.5-Max-Preview",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1471.0352510161892,
     "arena_rank": 33,
-    "arena_votes": 22356,
-    "arena_factuality_elo": 1475.3478897044029
+    "arena_votes": 22356
   },
   {
     "name": "GLM-5.2 (Max)",
     "arena_name": "GLM-5.2 (Max)",
     "arena_org": "zai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1469.5034703501647,
     "arena_rank": 35,
-    "arena_votes": 53923,
-    "arena_webdev_elo": 1607.7076564143517,
-    "arena_factuality_elo": 1462.6703305121907,
-    "arena_agent_score": -0.014478880799542636
+    "arena_votes": 53923
   },
   {
     "name": "Claude Sonnet 5.5 (xHigh)",
     "arena_name": "Claude Sonnet 5.5 (xHigh)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1469.3610736670175,
     "arena_rank": 36,
-    "arena_votes": 17616,
-    "arena_webdev_elo": 1771.4743271700327,
-    "arena_vision_elo": 1285.4214789168318,
-    "arena_factuality_elo": 1473.350497180003
+    "arena_votes": 17616
   },
   {
     "name": "ERNIE 5.1",
     "arena_name": "ERNIE 5.1",
     "arena_org": "baidu",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1468.0453642514349,
     "arena_rank": 38,
-    "arena_votes": 38911,
-    "arena_factuality_elo": 1456.6930982984388,
-    "arena_search_elo": 1227.066415358721
+    "arena_votes": 38911
   },
   {
     "name": "Gemini 3 Flash",
@@ -71074,18 +70590,12 @@
     "arena_org": "google",
     "sources": {
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench",
       "ocr_omnidoc": "omnidocbench"
     },
     "arena_elo": 1465.9368559389345,
     "arena_rank": 40,
     "arena_votes": 31096,
-    "arena_webdev_elo": 1440.5783141959546,
-    "arena_vision_elo": 1284.593872942087,
-    "arena_factuality_elo": 1467.992717796976,
     "sb_score": 54.6068,
     "sb_lift": 20.3884,
     "ocr_omnidoc": 92.62
@@ -71095,793 +70605,539 @@
     "arena_name": "MiMo-V2.5-Pro",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1463.9260899046499,
     "arena_rank": 41,
-    "arena_votes": 76445,
-    "arena_webdev_elo": 1479.1082785640929,
-    "arena_factuality_elo": 1464.3005196093056
+    "arena_votes": 76445
   },
   {
     "name": "DeepSeek-V4.1-Flash-20260910 (Max)",
     "arena_name": "DeepSeek-V4.1-Flash-20260910 (Max)",
     "arena_org": "deepseek",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1462.7856555605854,
     "arena_rank": 42,
-    "arena_votes": 13471,
-    "arena_vision_elo": 1278.3191319796588,
-    "arena_factuality_elo": 1467.485205585435
+    "arena_votes": 13471
   },
   {
     "name": "Claude Opus 4.8 (High)",
     "arena_name": "Claude Opus 4.8 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1461.5212096915589,
     "arena_rank": 44,
-    "arena_votes": 62886,
-    "arena_webdev_elo": 1555.2744662003531,
-    "arena_vision_elo": 1294.0694101739505,
-    "arena_factuality_elo": 1470.265069706231
+    "arena_votes": 62886
   },
   {
     "name": "Kimi K3.1 Pro (Max)",
     "arena_name": "Kimi K3.1 Pro (Max)",
     "arena_org": "moonshot",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1458.934117265021,
     "arena_rank": 45,
-    "arena_votes": 7378,
-    "arena_webdev_elo": 1680.719215435284,
-    "arena_factuality_elo": 1479.3031695979448,
-    "arena_agent_score": 0.04404979161684623
+    "arena_votes": 7378
   },
   {
     "name": "Gemini 2.5 Pro",
     "arena_name": "Gemini 2.5 Pro",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1457.836193492526,
     "arena_rank": 46,
-    "arena_votes": 124637,
-    "arena_webdev_elo": 1226.9936300579636,
-    "arena_vision_elo": 1263.2468531474788,
-    "arena_factuality_elo": 1461.822273093378
+    "arena_votes": 124637
   },
   {
     "name": "GPT-5.6 Sol (xHigh)",
     "arena_name": "GPT-5.6 Sol (xHigh)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1457.4045691903607,
     "arena_rank": 48,
-    "arena_votes": 43730,
-    "arena_vision_elo": 1281.7271365185823,
-    "arena_factuality_elo": 1476.3011432346252,
-    "arena_search_elo": 1256.1534304411045,
-    "arena_agent_score": 0.04637802545821812
+    "arena_votes": 43730
   },
   {
     "name": "Qwen3.7-Plus",
     "arena_name": "Qwen3.7-Plus",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1454.3687889519456,
     "arena_rank": 50,
-    "arena_votes": 41156,
-    "arena_vision_elo": 1276.8703409017253,
-    "arena_factuality_elo": 1452.591513936294,
-    "arena_agent_score": -0.1089550765563372
+    "arena_votes": 41156
   },
   {
     "name": "GPT-5.4",
     "arena_name": "GPT-5.4",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1452.29658034748,
     "arena_rank": 52,
-    "arena_votes": 66878,
-    "arena_webdev_elo": 1399.1988544496612,
-    "arena_vision_elo": 1291.5231437625714,
-    "arena_factuality_elo": 1474.7706150128793
+    "arena_votes": 66878
   },
   {
     "name": "Grok 4.20 Beta (Reasoning, 0309)",
     "arena_name": "Grok 4.20 Beta (Reasoning, 0309)",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1451.2981230600003,
     "arena_rank": 54,
-    "arena_votes": 65514,
-    "arena_webdev_elo": 1376.450746555105,
-    "arena_vision_elo": 1262.7825131674879,
-    "arena_factuality_elo": 1456.0017276478648
+    "arena_votes": 65514
   },
   {
     "name": "Grok 4.20 Multi-Agent Beta (0309)",
     "arena_name": "Grok 4.20 Multi-Agent Beta (0309)",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1451.0371661407817,
     "arena_rank": 55,
-    "arena_votes": 64036,
-    "arena_vision_elo": 1259.5458781322304,
-    "arena_factuality_elo": 1457.6085388991253,
-    "arena_search_elo": 1205.1519415609662
+    "arena_votes": 64036
   },
   {
     "name": "MiMo-V2.6-Flash",
     "arena_name": "MiMo-V2.6-Flash",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1450.328652041152,
     "arena_rank": 57,
-    "arena_votes": 30312,
-    "arena_webdev_elo": 1638.058632887475,
-    "arena_vision_elo": 1257.8926006755673,
-    "arena_factuality_elo": 1450.1595562966402,
-    "arena_agent_score": -0.019765917095645937
+    "arena_votes": 30312
   },
   {
     "name": "GPT-5.6 Terra (xHigh)",
     "arena_name": "GPT-5.6 Terra (xHigh)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1448.9217174606842,
     "arena_rank": 58,
-    "arena_votes": 48549,
-    "arena_vision_elo": 1269.2503804143034,
-    "arena_factuality_elo": 1469.33742738436,
-    "arena_agent_score": -0.040144416408551195
+    "arena_votes": 48549
   },
   {
     "name": "amazon-nova-experimental-chat (26-02-10)",
     "arena_name": "amazon-nova-experimental-chat (26-02-10)",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1448.768818527857,
     "arena_rank": 59,
-    "arena_votes": 3498,
-    "arena_factuality_elo": 1451.8353921437886
+    "arena_votes": 3498
   },
   {
     "name": "Dola Seed 2.0 Pro",
     "arena_name": "Dola Seed 2.0 Pro",
     "arena_org": "bytedance",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1448.668417506245,
     "arena_rank": 60,
-    "arena_votes": 77965,
-    "arena_vision_elo": 1273.850407372323,
-    "arena_factuality_elo": 1421.077142997322
+    "arena_votes": 77965
   },
   {
     "name": "Claude Opus 4.5 (High, 32K, 20251101)",
     "arena_name": "Claude Opus 4.5 (High, 32K, 20251101)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1448.210242860559,
     "arena_rank": 61,
-    "arena_votes": 37227,
-    "arena_webdev_elo": 1493.7771278580997,
-    "arena_factuality_elo": 1459.0374411385292
+    "arena_votes": 37227
   },
   {
     "name": "Grok 4.5",
     "arena_name": "Grok 4.5",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1447.8715364370187,
     "arena_rank": 62,
-    "arena_votes": 38965,
-    "arena_webdev_elo": 1552.3505804543609,
-    "arena_vision_elo": 1287.8483463442801,
-    "arena_factuality_elo": 1464.629491151915,
-    "arena_search_elo": 1215.5922274152717
+    "arena_votes": 38965
   },
   {
     "name": "Qwen3.6-Max-Preview",
     "arena_name": "Qwen3.6-Max-Preview",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1446.3453099051171,
     "arena_rank": 63,
-    "arena_votes": 5370,
-    "arena_webdev_elo": 1481.3062701200272,
-    "arena_factuality_elo": 1452.262734061757
+    "arena_votes": 5370
   },
   {
     "name": "GPT-6.1 Sol (Max)",
     "arena_name": "GPT-6.1 Sol (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1445.7343463885259,
     "arena_rank": 65,
-    "arena_votes": 16525,
-    "arena_webdev_elo": 1747.0172483375745,
-    "arena_vision_elo": 1283.3150777948033,
-    "arena_factuality_elo": 1470.0821676432738,
-    "arena_search_elo": 1229.6379054830275,
-    "arena_agent_score": 0.13766977274332784
+    "arena_votes": 16525
   },
   {
     "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
     "arena_name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
     "arena_org": "nvidia",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1445.5764533467532,
     "arena_rank": 66,
-    "arena_votes": 11354,
-    "arena_factuality_elo": 1432.3907569323658
+    "arena_votes": 11354
   },
   {
     "name": "DeepSeek-V4-Pro Preview (High)",
     "arena_name": "DeepSeek-V4-Pro Preview (High)",
     "arena_org": "deepseek",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1445.0029880609873,
     "arena_rank": 67,
-    "arena_votes": 54019,
-    "arena_webdev_elo": 1463.7881567791114,
-    "arena_factuality_elo": 1447.5957043384542
+    "arena_votes": 54019
   },
   {
     "name": "Grok 4.20 Beta 1",
     "arena_name": "Grok 4.20 Beta 1",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1444.6322490231764,
     "arena_rank": 69,
-    "arena_votes": 27570,
-    "arena_factuality_elo": 1452.7747438099375,
-    "arena_search_elo": 1190.755083060039
+    "arena_votes": 27570
   },
   {
     "name": "DeepSeek-V4-Pro (High, 20260813)",
     "arena_name": "DeepSeek-V4-Pro (High, 20260813)",
     "arena_org": "deepseek",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1444.5607293394455,
     "arena_rank": 70,
-    "arena_votes": 9529,
-    "arena_webdev_elo": 1581.540680564057,
-    "arena_factuality_elo": 1452.8534079121844
+    "arena_votes": 9529
   },
   {
     "name": "ERNIE 5.0 (0110)",
     "arena_name": "ERNIE 5.0 (0110)",
     "arena_org": "baidu",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1444.1730792881917,
     "arena_rank": 71,
-    "arena_votes": 36106,
-    "arena_factuality_elo": 1445.3068246878918
+    "arena_votes": 36106
   },
   {
     "name": "Inkling",
     "arena_name": "Inkling",
     "arena_org": "thinky",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1443.99520904758,
     "arena_rank": 72,
-    "arena_votes": 55011,
-    "arena_webdev_elo": 1414.213298098298,
-    "arena_factuality_elo": 1452.1994280010729,
-    "arena_agent_score": -0.23858517554659148
+    "arena_votes": 55011
   },
   {
     "name": "Step 5 Preview",
     "arena_name": "Step 5 Preview",
     "arena_org": "stepfun",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1443.8043207305,
     "arena_rank": 73,
-    "arena_votes": 12270,
-    "arena_vision_elo": 1264.4833086872602,
-    "arena_factuality_elo": 1449.0782824407095,
-    "arena_agent_score": -0.05750332113516436
+    "arena_votes": 12270
   },
   {
     "name": "Gemma 4 31B",
     "arena_name": "Gemma 4 31B",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1442.8964006543702,
     "arena_rank": 74,
-    "arena_votes": 6118,
-    "arena_webdev_elo": 1370.91108364288,
-    "arena_vision_elo": 1279.1828290123856,
-    "arena_factuality_elo": 1449.4099759960884
+    "arena_votes": 6118
   },
   {
     "name": "ERNIE-5.0-Preview (1203)",
     "arena_name": "ERNIE-5.0-Preview (1203)",
     "arena_org": "baidu",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1442.6076718184022,
     "arena_rank": 75,
-    "arena_votes": 9738,
-    "arena_factuality_elo": 1442.2709779836498
+    "arena_votes": 9738
   },
   {
     "name": "GPT-5.1 (High)",
     "arena_name": "GPT-5.1 (High)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1442.4720877440564,
     "arena_rank": 76,
-    "arena_votes": 41354,
-    "arena_vision_elo": 1248.9648716141564,
-    "arena_factuality_elo": 1458.0130322899963
+    "arena_votes": 41354
   },
   {
     "name": "Gemini 3 Flash (Minimal)",
     "arena_name": "Gemini 3 Flash (Minimal)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1442.3468506988615,
     "arena_rank": 77,
-    "arena_votes": 89823,
-    "arena_webdev_elo": 1384.581142575712,
-    "arena_vision_elo": 1265.710118309822,
-    "arena_factuality_elo": 1451.0727896771423
+    "arena_votes": 89823
   },
   {
     "name": "Claude Sonnet 5 (High)",
     "arena_name": "Claude Sonnet 5 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1441.6715641367923,
     "arena_rank": 78,
-    "arena_votes": 52744,
-    "arena_webdev_elo": 1539.8216711563437,
-    "arena_vision_elo": 1271.8534853840952,
-    "arena_factuality_elo": 1451.2620225088647,
-    "arena_agent_score": 0.007737003364097394
+    "arena_votes": 52744
   },
   {
     "name": "GPT-6 Astra (Max)",
     "arena_name": "GPT-6 Astra (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1441.0866317204095,
     "arena_rank": 79,
-    "arena_votes": 21568,
-    "arena_webdev_elo": 1763.3150649117954,
-    "arena_vision_elo": 1275.4265420772035,
-    "arena_factuality_elo": 1468.1133511728488,
-    "arena_search_elo": 1230.529373971452,
-    "arena_agent_score": 0.18468553664138027
+    "arena_votes": 21568
   },
   {
     "name": "Hy3",
     "arena_name": "Hy3",
     "arena_org": "tencent",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1440.249691881732,
     "arena_rank": 80,
-    "arena_votes": 16292,
-    "arena_webdev_elo": 1507.2549776188596,
-    "arena_factuality_elo": 1448.2500914781208,
-    "arena_agent_score": -0.09747296505694286
+    "arena_votes": 16292
   },
   {
     "name": "Qwen3-Max-Preview",
     "arena_name": "Qwen3-Max-Preview",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1439.1641979045608,
     "arena_rank": 82,
-    "arena_votes": 27286,
-    "arena_factuality_elo": 1441.7641244747194
+    "arena_votes": 27286
   },
   {
     "name": "GPT-5.2 Chat (20260210)",
     "arena_name": "GPT-5.2 Chat (20260210)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1438.217610851841,
     "arena_rank": 84,
-    "arena_votes": 35578,
-    "arena_vision_elo": 1267.7397861888248,
-    "arena_factuality_elo": 1450.5258100598787
+    "arena_votes": 35578
   },
   {
     "name": "Qwen3.8-27B",
     "arena_name": "Qwen3.8-27B",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1437.7051143246026,
     "arena_rank": 85,
-    "arena_votes": 37444,
-    "arena_webdev_elo": 1589.9688155995736,
-    "arena_vision_elo": 1273.6418398011888,
-    "arena_factuality_elo": 1436.6099000465945,
-    "arena_agent_score": -0.0723269789847955
+    "arena_votes": 37444
   },
   {
     "name": "Qwen3.5-397B-A17B",
     "arena_name": "Qwen3.5-397B-A17B",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1437.5951002225488,
     "arena_rank": 86,
-    "arena_votes": 97273,
-    "arena_webdev_elo": 1400.127225608347,
-    "arena_vision_elo": 1262.041095568571,
-    "arena_factuality_elo": 1444.3461568301323
+    "arena_votes": 97273
   },
   {
     "name": "Grok 4.1 (Thinking)",
     "arena_name": "Grok 4.1 (Thinking)",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1436.723524926444,
     "arena_rank": 87,
-    "arena_votes": 65914,
-    "arena_webdev_elo": 1216.132818018684,
-    "arena_factuality_elo": 1434.570864998454
+    "arena_votes": 65914
   },
   {
     "name": "Grok 4.1",
     "arena_name": "Grok 4.1",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1436.275295764684,
     "arena_rank": 89,
-    "arena_votes": 68087,
-    "arena_factuality_elo": 1431.6815544894407
+    "arena_votes": 68087
   },
   {
     "name": "Gemini 3.5 Flash-Lite",
     "arena_name": "Gemini 3.5 Flash-Lite",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1434.9666669480375,
     "arena_rank": 92,
-    "arena_votes": 34934,
-    "arena_webdev_elo": 1434.3505356764,
-    "arena_vision_elo": 1267.9815540743348,
-    "arena_factuality_elo": 1446.5411102695746
+    "arena_votes": 34934
   },
   {
     "name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
     "arena_name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1434.214589700226,
     "arena_rank": 93,
-    "arena_votes": 83194,
-    "arena_webdev_elo": 1394.0206089254784,
-    "arena_factuality_elo": 1446.067057675404
+    "arena_votes": 83194
   },
   {
     "name": "Gemma 4 26B A4B",
     "arena_name": "Gemma 4 26B A4B",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1434.1781138617516,
     "arena_rank": 94,
-    "arena_votes": 6060,
-    "arena_webdev_elo": 1358.2101107361134,
-    "arena_vision_elo": 1259.0991572512473,
-    "arena_factuality_elo": 1444.5189325183128
+    "arena_votes": 6060
   },
   {
     "name": "GPT-5.6 Luna (xHigh)",
     "arena_name": "GPT-5.6 Luna (xHigh)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1430.8641689073697,
     "arena_rank": 96,
-    "arena_votes": 40411,
-    "arena_vision_elo": 1255.899204341775,
-    "arena_factuality_elo": 1459.9305716733409
+    "arena_votes": 40411
   },
   {
     "name": "Grok 4.6 (High)",
     "arena_name": "Grok 4.6 (High)",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1430.1017661392066,
     "arena_rank": 98,
-    "arena_votes": 34413,
-    "arena_webdev_elo": 1618.434251785878,
-    "arena_vision_elo": 1264.3018652005742,
-    "arena_factuality_elo": 1451.3387167002318
+    "arena_votes": 34413
   },
   {
     "name": "ERNIE-5.0-Preview (1022)",
     "arena_name": "ERNIE-5.0-Preview (1022)",
     "arena_org": "baidu",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1429.602763891322,
     "arena_rank": 99,
-    "arena_votes": 4735,
-    "arena_factuality_elo": 1439.4132579268207
+    "arena_votes": 4735
   },
   {
     "name": "Mistral Large 3",
     "arena_name": "Mistral Large 3",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1428.6973379730562,
     "arena_rank": 100,
-    "arena_votes": 88330,
-    "arena_webdev_elo": 1233.1251219319997,
-    "arena_vision_elo": 1221.4946026829728,
-    "arena_factuality_elo": 1434.5935223823685
+    "arena_votes": 88330
   },
   {
     "name": "ChatGPT-4o Latest (20250326)",
     "arena_name": "ChatGPT-4o Latest (20250326)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1428.4334162443856,
     "arena_rank": 101,
-    "arena_votes": 81621,
-    "arena_vision_elo": 1243.2109188657496,
-    "arena_factuality_elo": 1443.7207993969805
+    "arena_votes": 81621
   },
   {
     "name": "MiMo-V2.5",
     "arena_name": "MiMo-V2.5",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1427.629335769046,
     "arena_rank": 103,
-    "arena_votes": 46654,
-    "arena_webdev_elo": 1438.0520571053823,
-    "arena_vision_elo": 1247.169969591118,
-    "arena_factuality_elo": 1438.7834978075248
+    "arena_votes": 46654
   },
   {
     "name": "LongCat-Flash-Chat Exp (2602)",
     "arena_name": "LongCat-Flash-Chat Exp (2602)",
     "arena_org": "meituan",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1426.0444825597779,
     "arena_rank": 105,
-    "arena_votes": 28943,
-    "arena_factuality_elo": 1428.4969205094799
+    "arena_votes": 28943
   },
   {
     "name": "GPT-6.1 Terra (Max)",
     "arena_name": "GPT-6.1 Terra (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1426.0173531911273,
     "arena_rank": 106,
-    "arena_votes": 9100,
-    "arena_webdev_elo": 1690.0614989767262,
-    "arena_vision_elo": 1249.3473352792666,
-    "arena_factuality_elo": 1456.311410248347,
-    "arena_agent_score": 0.12932237672545233
+    "arena_votes": 9100
   },
   {
     "name": "Grok 3 Preview (02-24)",
@@ -71899,75 +71155,55 @@
     "arena_name": "DeepSeek-V3.2-Exp (Thinking)",
     "arena_org": "deepseek",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1424.862424847156,
     "arena_rank": 108,
-    "arena_votes": 8962,
-    "arena_factuality_elo": 1446.956276365948
+    "arena_votes": 8962
   },
   {
     "name": "DeepSeek-V4-Flash Preview (High)",
     "arena_name": "DeepSeek-V4-Flash Preview (High)",
     "arena_org": "deepseek",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1424.8108090421551,
     "arena_rank": 109,
-    "arena_votes": 51018,
-    "arena_webdev_elo": 1431.0297798263741,
-    "arena_factuality_elo": 1434.0068882031276
+    "arena_votes": 51018
   },
   {
     "name": "Mistral Medium 3.1 (2508)",
     "arena_name": "Mistral Medium 3.1 (2508)",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1424.501467782216,
     "arena_rank": 111,
-    "arena_votes": 94641,
-    "arena_vision_elo": 1172.3768241435928,
-    "arena_factuality_elo": 1429.013523959853
+    "arena_votes": 94641
   },
   {
     "name": "Beam 1.0 501B A23B",
     "arena_name": "Beam 1.0 501B A23B",
     "arena_org": "reflection",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1423.6826965498403,
     "arena_rank": 112,
-    "arena_votes": 3989,
-    "arena_webdev_elo": 1437.2424290905874,
-    "arena_factuality_elo": 1439.7031566630462,
-    "arena_agent_score": -0.10006512712838665
+    "arena_votes": 3989
   },
   {
     "name": "MiMo-V2-Omni",
     "arena_name": "MiMo-V2-Omni",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1422.612265016875,
     "arena_rank": 113,
-    "arena_votes": 20344,
-    "arena_vision_elo": 1227.8256887677219,
-    "arena_factuality_elo": 1434.8875004117417
+    "arena_votes": 20344
   },
   {
     "name": "LongCat-Flash-Chat",
@@ -71985,83 +71221,55 @@
     "arena_name": "GPT-5.1",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1422.2160922112062,
     "arena_rank": 116,
-    "arena_votes": 44154,
-    "arena_webdev_elo": 1342.4452869203615,
-    "arena_vision_elo": 1235.0216005724028,
-    "arena_factuality_elo": 1443.852799793064
+    "arena_votes": 44154
   },
   {
     "name": "Mistral Medium 3.5",
     "arena_name": "Mistral Medium 3.5",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1420.729941316447,
     "arena_rank": 117,
-    "arena_votes": 11621,
-    "arena_webdev_elo": 1262.8344995017474,
-    "arena_vision_elo": 1222.0829225458626,
-    "arena_factuality_elo": 1429.8767881218287,
-    "arena_agent_score": -0.1663120353439705
+    "arena_votes": 11621
   },
   {
     "name": "Kimi K2.5 (Instant)",
     "arena_name": "Kimi K2.5 (Instant)",
     "arena_org": "moonshot",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1420.387388515172,
     "arena_rank": 118,
-    "arena_votes": 8319,
-    "arena_webdev_elo": 1405.5511307316708,
-    "arena_vision_elo": 1253.1518378440335,
-    "arena_factuality_elo": 1429.105926348203
+    "arena_votes": 8319
   },
   {
     "name": "DeepSeek-V3.2 (Thinking)",
     "arena_name": "DeepSeek-V3.2 (Thinking)",
     "arena_org": "deepseek",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1420.2418000947177,
     "arena_rank": 119,
-    "arena_votes": 41709,
-    "arena_webdev_elo": 1362.6385059238398,
-    "arena_factuality_elo": 1432.6504478968711
+    "arena_votes": 41709
   },
   {
     "name": "Qwen3-VL-235B-A22B-Instruct",
     "arena_name": "Qwen3-VL-235B-A22B-Instruct",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1420.0741326125526,
     "arena_rank": 120,
-    "arena_votes": 11274,
-    "arena_vision_elo": 1246.5901517573402,
-    "arena_factuality_elo": 1414.9035922415528
+    "arena_votes": 11274
   },
   {
     "name": "DeepSeek-V3.1",
@@ -72090,88 +71298,66 @@
     "arena_name": "amazon-nova-experimental-chat (12-10)",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1419.3825594298228,
     "arena_rank": 123,
-    "arena_votes": 3710,
-    "arena_factuality_elo": 1423.9963329490013
+    "arena_votes": 3710
   },
   {
     "name": "GPT-5.5 Instant",
     "arena_name": "GPT-5.5 Instant",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1419.299705830966,
     "arena_rank": 124,
-    "arena_votes": 26803,
-    "arena_vision_elo": 1250.3005157029882,
-    "arena_factuality_elo": 1442.6633994594372
+    "arena_votes": 26803
   },
   {
     "name": "Claude Opus 4.1 (Thinking 16K, 20250805)",
     "arena_name": "Claude Opus 4.1 (Thinking 16K, 20250805)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1419.293955590313,
     "arena_rank": 125,
-    "arena_votes": 49340,
-    "arena_factuality_elo": 1433.1868270095667
+    "arena_votes": 49340
   },
   {
     "name": "Claude Opus 4.1 (20250805)",
     "arena_name": "Claude Opus 4.1 (20250805)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1418.4827488209567,
     "arena_rank": 127,
-    "arena_votes": 76868,
-    "arena_webdev_elo": 1390.5957522610067,
-    "arena_factuality_elo": 1434.9314869660438
+    "arena_votes": 76868
   },
   {
     "name": "Qwen3.5-122B-A10B",
     "arena_name": "Qwen3.5-122B-A10B",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1417.6514362979487,
     "arena_rank": 129,
-    "arena_votes": 29406,
-    "arena_webdev_elo": 1360.5319808175545,
-    "arena_vision_elo": 1243.8643069284203,
-    "arena_factuality_elo": 1427.8112231790976
+    "arena_votes": 29406
   },
   {
     "name": "Gemini 2.5 Flash",
     "arena_name": "Gemini 2.5 Flash",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1416.8613260405973,
     "arena_rank": 132,
-    "arena_votes": 124811,
-    "arena_vision_elo": 1235.5608525699968,
-    "arena_factuality_elo": 1436.0567189324427
+    "arena_votes": 124811
   },
   {
     "name": "DeepSeek-V3.1 (Thinking)",
@@ -72190,15 +71376,11 @@
     "arena_org": "openai",
     "sources": {
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "sb_score": "skillsbench"
     },
     "arena_elo": 1416.3012428894203,
     "arena_rank": 134,
     "arena_votes": 49175,
-    "arena_vision_elo": 1245.8351894225111,
-    "arena_factuality_elo": 1440.89666780988,
     "sb_score": 51.7046,
     "sb_lift": 22.0068
   },
@@ -72207,121 +71389,77 @@
     "arena_name": "Gemini 3.1 Flash-Lite Preview",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1416.1197319801345,
     "arena_rank": 135,
-    "arena_votes": 63402,
-    "arena_webdev_elo": 1255.8515743191679,
-    "arena_vision_elo": 1239.8854696618437,
-    "arena_factuality_elo": 1433.0167981776876
+    "arena_votes": 63402
   },
   {
     "name": "amazon-nova-experimental-chat (11-10)",
     "arena_name": "amazon-nova-experimental-chat (11-10)",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1414.7462835944425,
     "arena_rank": 137,
-    "arena_votes": 25835,
-    "arena_factuality_elo": 1414.6841258850247
+    "arena_votes": 25835
   },
   {
     "name": "Kimi K2 Thinking Turbo",
     "arena_name": "Kimi K2 Thinking Turbo",
     "arena_org": "moonshot",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1414.4677694297266,
     "arena_rank": 138,
-    "arena_votes": 62847,
-    "arena_webdev_elo": 1322.2251681892621,
-    "arena_factuality_elo": 1423.0326744181882
+    "arena_votes": 62847
   },
   {
     "name": "Inkling-Small",
     "arena_name": "Inkling-Small",
     "arena_org": "thinky",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1413.9550610439883,
     "arena_rank": 139,
-    "arena_votes": 37427,
-    "arena_webdev_elo": 1407.7102895694034,
-    "arena_vision_elo": 1236.1352351250296,
-    "arena_factuality_elo": 1426.0027180220652,
-    "arena_agent_score": -0.2360445630230733
+    "arena_votes": 37427
   },
   {
     "name": "Mistral Large 4",
     "arena_name": "Mistral Large 4",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1413.6650228865892,
     "arena_rank": 140,
-    "arena_votes": 10705,
-    "arena_webdev_elo": 1571.11297502031,
-    "arena_vision_elo": 1245.4135690995158,
-    "arena_factuality_elo": 1421.7183489652582,
-    "arena_agent_score": -0.08679496095514046
+    "arena_votes": 10705
   },
   {
     "name": "GPT-6.2 Sol (Max)",
     "arena_name": "GPT-6.2 Sol (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1413.6613007109495,
     "arena_rank": 141,
-    "arena_votes": 5526,
-    "arena_webdev_elo": 1750.7723841336506,
-    "arena_factuality_elo": 1444.4059067220849,
-    "arena_search_elo": 1179.1502621753448,
-    "arena_agent_score": 0.11426287873604754
+    "arena_votes": 5526
   },
   {
     "name": "GPT-6.2 Astra (Max)",
     "arena_name": "GPT-6.2 Astra (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1413.329882319853,
     "arena_rank": 142,
-    "arena_votes": 5268,
-    "arena_webdev_elo": 1769.7594767844737,
-    "arena_factuality_elo": 1443.9219628511612,
-    "arena_search_elo": 1191.3986839676506,
-    "arena_agent_score": 0.14525729845396668
+    "arena_votes": 5268
   },
   {
     "name": "GPT-5.2",
@@ -72329,17 +71467,11 @@
     "arena_org": "openai",
     "sources": {
       "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
       "ocr_omnidoc": "omnidocbench"
     },
     "arena_elo": 1411.9286285080884,
     "arena_rank": 144,
     "arena_votes": 82705,
-    "arena_webdev_elo": 1419.2479008597795,
-    "arena_vision_elo": 1228.4121868950954,
-    "arena_factuality_elo": 1441.3186486256718,
     "ocr_omnidoc": 86.59
   },
   {
@@ -72347,66 +71479,44 @@
     "arena_name": "MiMo-V2-Flash (Non-Thinking)",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1411.1948723749183,
     "arena_rank": 147,
-    "arena_votes": 47653,
-    "arena_webdev_elo": 1331.8041941038293,
-    "arena_factuality_elo": 1422.1098395785923
+    "arena_votes": 47653
   },
   {
     "name": "o3 (2025-04-16)",
     "arena_name": "o3 (2025-04-16)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1409.7329180060779,
     "arena_rank": 148,
-    "arena_votes": 58788,
-    "arena_vision_elo": 1214.0282141532068,
-    "arena_factuality_elo": 1404.4596084883497
+    "arena_votes": 58788
   },
   {
     "name": "Qwen3.5-27B",
     "arena_name": "Qwen3.5-27B",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1408.8474600075965,
     "arena_rank": 149,
-    "arena_votes": 28351,
-    "arena_webdev_elo": 1357.5217578573095,
-    "arena_vision_elo": 1239.1886927373282,
-    "arena_factuality_elo": 1419.3686729734363
+    "arena_votes": 28351
   },
   {
     "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
     "arena_name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
     "arena_org": "nvidia",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1407.4620830030485,
     "arena_rank": 151,
-    "arena_votes": 4036,
-    "arena_webdev_elo": 1401.9676321344282,
-    "arena_vision_elo": 1211.586970742789,
-    "arena_factuality_elo": 1425.6187471357541,
-    "arena_agent_score": -0.20327952169354263
+    "arena_votes": 4036
   },
   {
     "name": "Grok 4 Fast (Non-Reasoning)",
@@ -72424,60 +71534,44 @@
     "arena_name": "Hunyuan Vision 1.5 Thinking",
     "arena_org": "tencent",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1406.1594969543498,
     "arena_rank": 155,
-    "arena_votes": 2154,
-    "arena_vision_elo": 1179.1356447406808
+    "arena_votes": 2154
   },
   {
     "name": "Inkling 2 Small",
     "arena_name": "Inkling 2 Small",
     "arena_org": "thinky",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1402.8287841496954,
     "arena_rank": 158,
-    "arena_votes": 2682,
-    "arena_webdev_elo": 1640.4351662208433,
-    "arena_vision_elo": 1239.049474428662,
-    "arena_factuality_elo": 1424.4046855560543,
-    "arena_agent_score": 0.003971855368437214
+    "arena_votes": 2682
   },
   {
     "name": "Step-3.5-Flash",
     "arena_name": "Step-3.5-Flash",
     "arena_org": "stepfun",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1402.6119799422645,
     "arena_rank": 159,
-    "arena_votes": 59599,
-    "arena_factuality_elo": 1416.0515516537369
+    "arena_votes": 59599
   },
   {
     "name": "Hy3 preview",
     "arena_name": "Hy3 preview",
     "arena_org": "tencent",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1401.5632561482544,
     "arena_rank": 160,
-    "arena_votes": 6786,
-    "arena_webdev_elo": 1358.5971950422202,
-    "arena_factuality_elo": 1412.75552032982
+    "arena_votes": 6786
   },
   {
     "name": "Hunyuan T1 (20250711)",
@@ -72495,156 +71589,110 @@
     "arena_name": "Qwen3-VL-235B-A22B-Thinking",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1400.5592883972308,
     "arena_rank": 162,
-    "arena_votes": 7824,
-    "arena_vision_elo": 1206.7392823568389
+    "arena_votes": 7824
   },
   {
     "name": "Grok 4.7 (xHigh)",
     "arena_name": "Grok 4.7 (xHigh)",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1400.5535384650093,
     "arena_rank": 163,
-    "arena_votes": 26362,
-    "arena_webdev_elo": 1640.3984375774978,
-    "arena_vision_elo": 1230.3173205958192,
-    "arena_factuality_elo": 1438.8834660719408,
-    "arena_agent_score": 0.012399552365645897
+    "arena_votes": 26362
   },
   {
     "name": "Grok 4 Fast (Reasoning)",
     "arena_name": "Grok 4 Fast (Reasoning)",
     "arena_org": "xai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1399.559188511735,
     "arena_rank": 164,
-    "arena_votes": 18174,
-    "arena_webdev_elo": 1158.99625028132,
-    "arena_factuality_elo": 1417.0504399453444
+    "arena_votes": 18174
   },
   {
     "name": "GPT-6 Sol (Max)",
     "arena_name": "GPT-6 Sol (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1397.9342815341015,
     "arena_rank": 165,
-    "arena_votes": 23792,
-    "arena_webdev_elo": 1672.9214590985607,
-    "arena_vision_elo": 1232.0981396253785,
-    "arena_factuality_elo": 1442.2659619415167,
-    "arena_search_elo": 1173.8293732951793,
-    "arena_agent_score": 0.0730991764812774
+    "arena_votes": 23792
   },
   {
     "name": "Claude Haiku 5.5 (High)",
     "arena_name": "Claude Haiku 5.5 (High)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1397.829955735574,
     "arena_rank": 166,
-    "arena_votes": 18415,
-    "arena_webdev_elo": 1593.5540754188758,
-    "arena_factuality_elo": 1425.936140949716,
-    "arena_agent_score": -0.0043236056865421126
+    "arena_votes": 18415
   },
   {
     "name": "Qwen3.5-Flash",
     "arena_name": "Qwen3.5-Flash",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1397.2279861882803,
     "arena_rank": 167,
-    "arena_votes": 60964,
-    "arena_webdev_elo": 1243.2562087395095,
-    "arena_factuality_elo": 1413.8016820172263
+    "arena_votes": 60964
   },
   {
     "name": "amazon-nova-experimental-chat (26-01-10)",
     "arena_name": "amazon-nova-experimental-chat (26-01-10)",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1394.8673378540616,
     "arena_rank": 170,
-    "arena_votes": 3516,
-    "arena_factuality_elo": 1401.594912569781
+    "arena_votes": 3516
   },
   {
     "name": "MiMo-V2-Flash (Thinking)",
     "arena_name": "MiMo-V2-Flash (Thinking)",
     "arena_org": "xiaomi",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1394.8363670127437,
     "arena_rank": 171,
-    "arena_votes": 11050,
-    "arena_webdev_elo": 1291.0293306377075,
-    "arena_factuality_elo": 1409.4111079800355
+    "arena_votes": 11050
   },
   {
     "name": "Qwen3.5-35B-A3B",
     "arena_name": "Qwen3.5-35B-A3B",
     "arena_org": "alibaba",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1394.7579149484304,
     "arena_rank": 172,
-    "arena_votes": 30092,
-    "arena_webdev_elo": 1253.498090202203,
-    "arena_factuality_elo": 1407.2604811956714
+    "arena_votes": 30092
   },
   {
     "name": "amazon-nova-experimental-chat (10-20)",
     "arena_name": "amazon-nova-experimental-chat (10-20)",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1393.956376574752,
     "arena_rank": 173,
-    "arena_votes": 11543,
-    "arena_factuality_elo": 1399.6153084036248
+    "arena_votes": 11543
   },
   {
     "name": "Qwen3-235B-A22B (Non-Thinking)",
@@ -72662,81 +71710,55 @@
     "arena_name": "MiniMax-M2.1 Preview",
     "arena_org": "minimax",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1391.8521705779262,
     "arena_rank": 175,
-    "arena_votes": 17103,
-    "arena_webdev_elo": 1383.9571568760575,
-    "arena_factuality_elo": 1410.4381717328188
+    "arena_votes": 17103
   },
   {
     "name": "GPT-6 Luna (Max)",
     "arena_name": "GPT-6 Luna (Max)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_search_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1390.579664131676,
     "arena_rank": 176,
-    "arena_votes": 120692,
-    "arena_webdev_elo": 1577.8714313975654,
-    "arena_vision_elo": 1210.911414631396,
-    "arena_factuality_elo": 1465.5002931463262,
-    "arena_search_elo": 1156.8068423500001,
-    "arena_agent_score": -0.003546823432029473
+    "arena_votes": 120692
   },
   {
     "name": "Muse Glimmer",
     "arena_name": "Muse Glimmer",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1389.0563016601045,
     "arena_rank": 177,
-    "arena_votes": 3784,
-    "arena_webdev_elo": 1352.4793427324453,
-    "arena_factuality_elo": 1402.24622942481
+    "arena_votes": 3784
   },
   {
     "name": "GPT-5.3 Chat",
     "arena_name": "GPT-5.3 Chat",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1389.0376575784053,
     "arena_rank": 178,
-    "arena_votes": 33946,
-    "arena_factuality_elo": 1417.4271354765679
+    "arena_votes": 33946
   },
   {
     "name": "Solar Pro 4",
     "arena_name": "Solar Pro 4",
     "arena_org": "upstage",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1388.3321790220261,
     "arena_rank": 179,
-    "arena_votes": 26958,
-    "arena_webdev_elo": 1369.2044678594127,
-    "arena_factuality_elo": 1414.711384622695,
-    "arena_agent_score": -0.28674383832936806
+    "arena_votes": 26958
   },
   {
     "name": "Qwen3-30B-A3B-Instruct (2507)",
@@ -72754,41 +71776,33 @@
     "arena_name": "Kimi K2 Preview (0905)",
     "arena_org": "moonshot",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1380.0901926118904,
     "arena_rank": 183,
-    "arena_votes": 11567,
-    "arena_factuality_elo": 1401.9469415662325
+    "arena_votes": 11567
   },
   {
     "name": "Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",
     "arena_name": "Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1379.450940409487,
     "arena_rank": 184,
-    "arena_votes": 47169,
-    "arena_vision_elo": 1197.6280253795305,
-    "arena_factuality_elo": 1406.3905454687135
+    "arena_votes": 47169
   },
   {
     "name": "NVIDIA-Nemotron-3-Super-120B-A12B",
     "arena_name": "NVIDIA-Nemotron-3-Super-120B-A12B",
     "arena_org": "nvidia",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1377.2638040133634,
     "arena_rank": 185,
-    "arena_votes": 7835,
-    "arena_factuality_elo": 1389.4027447042388
+    "arena_votes": 7835
   },
   {
     "name": "Hunyuan TurboS (20250416)",
@@ -72806,13 +71820,11 @@
     "arena_name": "Claude Opus 4 (Thinking 16K, 20250514)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1377.0113768349788,
     "arena_rank": 187,
-    "arena_votes": 35833,
-    "arena_vision_elo": 1191.8466972849105
+    "arena_votes": 35833
   },
   {
     "name": "Kimi K2 Preview (0711)",
@@ -72830,13 +71842,11 @@
     "arena_name": "Mistral Medium 3 (2505)",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1370.161293818176,
     "arena_rank": 194,
-    "arena_votes": 32746,
-    "arena_vision_elo": 1156.8166935430027
+    "arena_votes": 32746
   },
   {
     "name": "Grok 3 Mini (High)",
@@ -72854,26 +71864,22 @@
     "arena_name": "Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1369.3696422606477,
     "arena_rank": 196,
-    "arena_votes": 32319,
-    "arena_vision_elo": 1187.4190652818227
+    "arena_votes": 32319
   },
   {
     "name": "Claude Opus 4 (20250514)",
     "arena_name": "Claude Opus 4 (20250514)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1365.8601552067214,
     "arena_rank": 200,
-    "arena_votes": 42950,
-    "arena_vision_elo": 1175.4330463460915
+    "arena_votes": 42950
   },
   {
     "name": "Grok 3 Mini Beta",
@@ -72902,13 +71908,11 @@
     "arena_name": "Amazon Nova 2 Lite",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1361.8192741496268,
     "arena_rank": 205,
-    "arena_votes": 12333,
-    "arena_factuality_elo": 1379.3942383239432
+    "arena_votes": 12333
   },
   {
     "name": "Ling-flash-2.0",
@@ -72926,194 +71930,154 @@
     "arena_name": "Granite 4.2 30B",
     "arena_org": "ibm",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1360.8933945536423,
     "arena_rank": 207,
-    "arena_votes": 3304,
-    "arena_factuality_elo": 1375.2224712749655
+    "arena_votes": 3304
   },
   {
     "name": "INTELLECT-3",
     "arena_name": "INTELLECT-3",
     "arena_org": "",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1356.4640316145606,
     "arena_rank": 210,
-    "arena_votes": 5400,
-    "arena_factuality_elo": 1373.1206530538443
+    "arena_votes": 5400
   },
   {
     "name": "Mercury 2",
     "arena_name": "Mercury 2",
     "arena_org": "inception-ai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1354.77810611503,
     "arena_rank": 212,
-    "arena_votes": 3152,
-    "arena_webdev_elo": 1169.669969169701,
-    "arena_factuality_elo": 1367.4195233594503
+    "arena_votes": 3152
   },
   {
     "name": "o4-mini (2025-04-16)",
     "arena_name": "o4-mini (2025-04-16)",
     "arena_org": "openai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1353.1375329597677,
     "arena_rank": 214,
-    "arena_votes": 44781,
-    "arena_vision_elo": 1193.929746434198,
-    "arena_factuality_elo": 1367.2266430158227
+    "arena_votes": 44781
   },
   {
     "name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
     "arena_name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1350.9832729042362,
     "arena_rank": 216,
-    "arena_votes": 34075,
-    "arena_vision_elo": 1191.2349659332624
+    "arena_votes": 34075
   },
   {
     "name": "GLM-4.7-Flash",
     "arena_name": "GLM-4.7-Flash",
     "arena_org": "zai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1350.714864858428,
     "arena_rank": 217,
-    "arena_votes": 11916,
-    "arena_factuality_elo": 1369.4515070897457
+    "arena_votes": 11916
   },
   {
     "name": "Step-3",
     "arena_name": "Step-3",
     "arena_org": "stepfun",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1350.205187382936,
     "arena_rank": 218,
-    "arena_votes": 6279,
-    "arena_vision_elo": 1176.0291276214064
+    "arena_votes": 6279
   },
   {
     "name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
     "arena_name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
     "arena_org": "nvidia",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1348.0922507087166,
     "arena_rank": 219,
-    "arena_votes": 15651,
-    "arena_factuality_elo": 1362.1588992835484
+    "arena_votes": 15651
   },
   {
     "name": "Inkling 2 Mini",
     "arena_name": "Inkling 2 Mini",
     "arena_org": "thinky",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena",
-      "arena_factuality_elo": "arena",
-      "arena_agent_score": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1343.6829566726776,
     "arena_rank": 220,
-    "arena_votes": 1793,
-    "arena_webdev_elo": 1559.5518265779042,
-    "arena_vision_elo": 1181.1988909347697,
-    "arena_factuality_elo": 1377.8343816880022,
-    "arena_agent_score": -0.09847853703450442
+    "arena_votes": 1793
   },
   {
     "name": "MiniMax-M1",
     "arena_name": "MiniMax-M1",
     "arena_org": "minimax",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1342.668290477643,
     "arena_rank": 221,
-    "arena_votes": 34218,
-    "arena_factuality_elo": 1369.5650880299806
+    "arena_votes": 34218
   },
   {
     "name": "Trinity Large Thinking",
     "arena_name": "Trinity Large Thinking",
     "arena_org": "",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1340.1507404059694,
     "arena_rank": 223,
-    "arena_votes": 29913,
-    "arena_webdev_elo": 1237.163376107636,
-    "arena_factuality_elo": 1369.8810815412212
+    "arena_votes": 29913
   },
   {
     "name": "Claude Sonnet 4 (20250514)",
     "arena_name": "Claude Sonnet 4 (20250514)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1339.155926689978,
     "arena_rank": 226,
-    "arena_votes": 39090,
-    "arena_vision_elo": 1175.3971981591046
+    "arena_votes": 39090
   },
   {
     "name": "Trinity Large Preview",
     "arena_name": "Trinity Large Preview",
     "arena_org": "",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1338.9538292102538,
     "arena_rank": 227,
-    "arena_votes": 30926,
-    "arena_factuality_elo": 1371.6043785376237
+    "arena_votes": 30926
   },
   {
     "name": "Mistral Small 3.2 (2506)",
     "arena_name": "Mistral Small 3.2 (2506)",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1338.3255080902882,
     "arena_rank": 228,
-    "arena_votes": 17427,
-    "arena_vision_elo": 1142.0308901929243
+    "arena_votes": 17427
   },
   {
     "name": "Llama 3.3 Nemotron Super 49B v1.5",
@@ -73142,13 +72106,11 @@
     "arena_name": "Step-1o Turbo (202506)",
     "arena_org": "stepfun",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1335.6745937132837,
     "arena_rank": 231,
-    "arena_votes": 8897,
-    "arena_vision_elo": 1185.3439125001328
+    "arena_votes": 8897
   },
   {
     "name": "Ring-flash-2.0",
@@ -73166,13 +72128,11 @@
     "arena_name": "GLM-4.5V",
     "arena_org": "zai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1332.6249881539622,
     "arena_rank": 234,
-    "arena_votes": 4807,
-    "arena_vision_elo": 1154.0501146907304
+    "arena_votes": 4807
   },
   {
     "name": "GLM-4-Plus (0111)",
@@ -73190,13 +72150,11 @@
     "arena_name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
     "arena_org": "nvidia",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1329.6191676776025,
     "arena_rank": 238,
-    "arena_votes": 25011,
-    "arena_factuality_elo": 1368.7957546178066
+    "arena_votes": 25011
   },
   {
     "name": "Qwen-Plus (0125)",
@@ -73247,26 +72205,22 @@
     "arena_name": "Granite 4.2 8B",
     "arena_org": "ibm",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1318.5321161451898,
     "arena_rank": 248,
-    "arena_votes": 3174,
-    "arena_factuality_elo": 1341.0417571874282
+    "arena_votes": 3174
   },
   {
     "name": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
     "arena_name": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
     "arena_org": "anthropic",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1314.3577679115847,
     "arena_rank": 251,
-    "arena_votes": 38119,
-    "arena_vision_elo": 1168.702471632086
+    "arena_votes": 38119
   },
   {
     "name": "Hunyuan Turbo (0110)",
@@ -73284,13 +72238,11 @@
     "arena_name": "Olmo 3.1 32B Instruct",
     "arena_org": "allenai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1311.1827514035936,
     "arena_rank": 253,
-    "arena_votes": 11723,
-    "arena_factuality_elo": 1341.3232663812284
+    "arena_votes": 11723
   },
   {
     "name": "Llama 3.3 Nemotron Super 49B v1",
@@ -73343,13 +72295,11 @@
     "arena_name": "Olmo 3 32B Think",
     "arena_org": "allenai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1299.234806245647,
     "arena_rank": 259,
-    "arena_votes": 5789,
-    "arena_factuality_elo": 1318.320102686177
+    "arena_votes": 5789
   },
   {
     "name": "Qwen2.5-Plus (1127)",
@@ -73380,13 +72330,11 @@
     "arena_name": "Granite 4.2 3B",
     "arena_org": "ibm",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1292.6100649566467,
     "arena_rank": 264,
-    "arena_votes": 3169,
-    "arena_factuality_elo": 1323.2937091268684
+    "arena_votes": 3169
   },
   {
     "name": "Athene V2 Chat",
@@ -73404,15 +72352,11 @@
     "arena_name": "Granite 4.1 8B",
     "arena_org": "ibm",
     "sources": {
-      "arena_elo": "arena",
-      "arena_webdev_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1291.1815035832415,
     "arena_rank": 266,
-    "arena_votes": 4120,
-    "arena_webdev_elo": 1193.297398505849,
-    "arena_factuality_elo": 1310.9962114278487
+    "arena_votes": 4120
   },
   {
     "name": "GLM-4-Plus",
@@ -73452,13 +72396,11 @@
     "arena_name": "Molmo 2 8B",
     "arena_org": "allenai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1286.785715116698,
     "arena_rank": 272,
-    "arena_votes": 820,
-    "arena_vision_elo": 1080.7425230080175
+    "arena_votes": 820
   },
   {
     "name": "Llama 3.1 405B Instruct (BF16)",
@@ -73487,13 +72429,11 @@
     "arena_name": "Mercury",
     "arena_org": "inception-ai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1281.8189571197354,
     "arena_rank": 280,
-    "arena_votes": 1964,
-    "arena_factuality_elo": 1304.050231781539
+    "arena_votes": 1964
   },
   {
     "name": "Llama 3.1 405B Instruct (FP8)",
@@ -73522,13 +72462,11 @@
     "arena_name": "Llama 4 Scout 17B 16E Instruct",
     "arena_org": "meta",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1279.0705539301835,
     "arena_rank": 284,
-    "arena_votes": 29762,
-    "arena_vision_elo": 1118.5502763041573
+    "arena_votes": 29762
   },
   {
     "name": "Gemini Advanced (0514)",
@@ -73546,13 +72484,11 @@
     "arena_name": "Mistral Small 3.1 24B Instruct (2503)",
     "arena_org": "mistral",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1277.1075258197936,
     "arena_rank": 286,
-    "arena_votes": 32649,
-    "arena_vision_elo": 1136.2160059949863
+    "arena_votes": 32649
   },
   {
     "name": "Hunyuan Standard (2025-02-10)",
@@ -73571,13 +72507,11 @@
     "arena_org": "google",
     "sources": {
       "arena_elo": "arena",
-      "arena_vision_elo": "arena",
       "aider_pass_rate": "aider"
     },
     "arena_elo": 1273.4874213683788,
     "arena_rank": 289,
     "arena_votes": 79138,
-    "arena_vision_elo": 1088.2534891446342,
     "aider_pass_rate": 0.45899999999999996
   },
   {
@@ -73585,13 +72519,11 @@
     "arena_name": "Olmo 3.1 32B Think",
     "arena_org": "allenai",
     "sources": {
-      "arena_elo": "arena",
-      "arena_factuality_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1270.9157245485944,
     "arena_rank": 292,
-    "arena_votes": 8241,
-    "arena_factuality_elo": 1299.3810177285736
+    "arena_votes": 8241
   },
   {
     "name": "Athene 70B (0725)",
@@ -73620,13 +72552,11 @@
     "arena_name": "Hunyuan Large Vision",
     "arena_org": "tencent",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1263.0069987116535,
     "arena_rank": 298,
-    "arena_votes": 5272,
-    "arena_vision_elo": 1179.9084499989751
+    "arena_votes": 5272
   },
   {
     "name": "GPT-4 Turbo Preview (0125)",
@@ -73644,13 +72574,11 @@
     "arena_name": "Amazon Nova Pro 1.0",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1258.6828257950542,
     "arena_rank": 302,
-    "arena_votes": 24745,
-    "arena_vision_elo": 980.3936938836327
+    "arena_votes": 24745
   },
   {
     "name": "Magistral Medium (2506)",
@@ -73690,13 +72618,11 @@
     "arena_name": "Gemini 1.5 Flash (001)",
     "arena_org": "google",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1239.294753038323,
     "arena_rank": 308,
-    "arena_votes": 62833,
-    "arena_vision_elo": 1007.9086541143223
+    "arena_votes": 62833
   },
   {
     "name": "Mistral Small 24B Instruct (2501)",
@@ -73714,13 +72640,11 @@
     "arena_name": "Amazon Nova Lite 1.0",
     "arena_org": "amazon",
     "sources": {
-      "arena_elo": "arena",
-      "arena_vision_elo": "arena"
+      "arena_elo": "arena"
     },
     "arena_elo": 1228.4796958618176,
     "arena_rank": 314,
-    "arena_votes": 19372,
-    "arena_vision_elo": 990.3865473578862
+    "arena_votes": 19372
   },
   {
     "name": "Llama 3.1 Nemotron 51B Instruct",
@@ -74299,928 +73223,6 @@
     "arena_votes": 3412
   },
   {
-    "name": "Claude Opus 5.5 (Max)",
-    "arena_name": "Claude Opus 5.5 (Max)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1817.3729895651677,
-    "arena_agent_score": 0.24819969553423818
-  },
-  {
-    "name": "Claude Fable 5.2 (xHigh)",
-    "arena_name": "Claude Fable 5.2 (xHigh)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1816.1966597943356
-  },
-  {
-    "name": "Gemini 4 Neon (xHigh)",
-    "arena_name": "Gemini 4 Neon (xHigh)",
-    "arena_org": "google",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1757.241426952389,
-    "arena_agent_score": 0.2110633502892175
-  },
-  {
-    "name": "Qwen4-Max (xHigh)",
-    "arena_name": "Qwen4-Max (xHigh)",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1750.139839521672,
-    "arena_agent_score": 0.07113320575171041
-  },
-  {
-    "name": "Muse Wonder Full (Max)",
-    "arena_name": "Muse Wonder Full (Max)",
-    "arena_org": "meta",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1724.8350482813705,
-    "arena_agent_score": 0.09851783947070503
-  },
-  {
-    "name": "Claude Sonnet 5.5 (High)",
-    "arena_name": "Claude Sonnet 5.5 (High)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1713.9721882285003,
-    "arena_agent_score": 0.09063203735979389
-  },
-  {
-    "name": "Gemini 4 Hydrogen (xHigh)",
-    "arena_name": "Gemini 4 Hydrogen (xHigh)",
-    "arena_org": "google",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1700.2735249580269,
-    "arena_agent_score": 0.16031554143701657
-  },
-  {
-    "name": "GLM-5.4 (Max)",
-    "arena_name": "GLM-5.4 (Max)",
-    "arena_org": "zai",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1689.6890635255813,
-    "arena_agent_score": 0.031251164011633886
-  },
-  {
-    "name": "Qwen3.8-Max (0902)",
-    "arena_name": "Qwen3.8-Max (0902)",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1670.2465951310537
-  },
-  {
-    "name": "DeepSeek-V4.1-Flash-20261017 (Max)",
-    "arena_name": "DeepSeek-V4.1-Flash-20261017 (Max)",
-    "arena_org": "deepseek",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1660.2447366964145,
-    "arena_agent_score": 0.0017083566423710622
-  },
-  {
-    "name": "Hy4",
-    "arena_name": "Hy4",
-    "arena_org": "tencent",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1656.7790975963721,
-    "arena_agent_score": 0.06583468580933825
-  },
-  {
-    "name": "Hy4 preview",
-    "arena_name": "Hy4 preview",
-    "arena_org": "tencent",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1631.2710722444642
-  },
-  {
-    "name": "Qwen3.8-Flash-Next",
-    "arena_name": "Qwen3.8-Flash-Next",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1624.8461398000738,
-    "arena_agent_score": -0.06273739055625134
-  },
-  {
-    "name": "Muse Spark 1.3 (xHigh)",
-    "arena_name": "Muse Spark 1.3 (xHigh)",
-    "arena_org": "meta",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_vision_elo": "arena"
-    },
-    "arena_webdev_elo": 1619.3853761277703,
-    "arena_vision_elo": 1302.6151888238724
-  },
-  {
-    "name": "GPT-5.6 Sol (xHigh, Codex Harness)",
-    "arena_name": "GPT-5.6 Sol (xHigh, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1615.61898311431
-  },
-  {
-    "name": "Ergo",
-    "arena_name": "Ergo",
-    "arena_org": "amazon",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1612.0285533709662
-  },
-  {
-    "name": "U2 Flash",
-    "arena_name": "U2 Flash",
-    "arena_org": "unisound",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1607.1711617866165
-  },
-  {
-    "name": "MiniMax-M3.1-Flash",
-    "arena_name": "MiniMax-M3.1-Flash",
-    "arena_org": "minimax",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1584.1552623487821,
-    "arena_agent_score": -0.061702714637791894
-  },
-  {
-    "name": "Muse Ember (Max)",
-    "arena_name": "Muse Ember (Max)",
-    "arena_org": "meta",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1584.061648553259,
-    "arena_agent_score": -0.0028851830131295976
-  },
-  {
-    "name": "DeepSeek-V4-Flash (High)",
-    "arena_name": "DeepSeek-V4-Flash (High)",
-    "arena_org": "deepseek",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1582.1073944336667
-  },
-  {
-    "name": "Step 5 Preview (High)",
-    "arena_name": "Step 5 Preview (High)",
-    "arena_org": "stepfun",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1571.4496513152394
-  },
-  {
-    "name": "Muse Spark Open (Max)",
-    "arena_name": "Muse Spark Open (Max)",
-    "arena_org": "meta",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1521.9987281359988
-  },
-  {
-    "name": "GPT-5.6 Terra (xHigh, Codex Harness)",
-    "arena_name": "GPT-5.6 Terra (xHigh, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1520.5509451846
-  },
-  {
-    "name": "GPT-5.6 Luna (xHigh, Codex Harness)",
-    "arena_name": "GPT-5.6 Luna (xHigh, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1519.4259155894551
-  },
-  {
-    "name": "Seed2.1 Pro Preview",
-    "arena_name": "Seed2.1 Pro Preview",
-    "arena_org": "bytedance",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1517.5362030090507
-  },
-  {
-    "name": "Qwen3.7-Max (20260517)",
-    "arena_name": "Qwen3.7-Max (20260517)",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1515.7300044501478
-  },
-  {
-    "name": "GPT-5.5 (xHigh, Codex Harness)",
-    "arena_name": "GPT-5.5 (xHigh, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1512.321012831412
-  },
-  {
-    "name": "GPT-5.5 (High, Codex Harness)",
-    "arena_name": "GPT-5.5 (High, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1486.8461416322598
-  },
-  {
-    "name": "Spark-X2.6",
-    "arena_name": "Spark-X2.6",
-    "arena_org": "synlan",
-    "sources": {
-      "arena_webdev_elo": "arena",
-      "arena_agent_score": "arena"
-    },
-    "arena_webdev_elo": 1486.5261160943055,
-    "arena_agent_score": -0.15982747989321403
-  },
-  {
-    "name": "GPT-5.4 (High, Codex Harness)",
-    "arena_name": "GPT-5.4 (High, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1461.7257482520852
-  },
-  {
-    "name": "GPT-5.5 (Codex Harness)",
-    "arena_name": "GPT-5.5 (Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1455.6215384239094
-  },
-  {
-    "name": "GPT-5.4 (Medium, Codex Harness)",
-    "arena_name": "GPT-5.4 (Medium, Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1442.1357392152274
-  },
-  {
-    "name": "GPT-5 (Medium)",
-    "arena_name": "GPT-5 (Medium)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1417.6901949733692
-  },
-  {
-    "name": "GPT-5.3-Codex (Codex Harness)",
-    "arena_name": "GPT-5.3-Codex (Codex Harness)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1370.6334557105354
-  },
-  {
-    "name": "GPT-5.1 (Medium)",
-    "arena_name": "GPT-5.1 (Medium)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1397.4239495650886
-  },
-  {
-    "name": "Laguna M.1",
-    "arena_name": "Laguna M.1",
-    "arena_org": "poolside",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1350.7019069219648
-  },
-  {
-    "name": "Laguna XS.2",
-    "arena_name": "Laguna XS.2",
-    "arena_org": "poolside",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1303.572684091385
-  },
-  {
-    "name": "KAT-Coder-Pro V1",
-    "arena_name": "KAT-Coder-Pro V1",
-    "arena_org": "kwaikat",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1257.1568650028346
-  },
-  {
-    "name": "Devstral 2",
-    "arena_name": "Devstral 2",
-    "arena_org": "mistral",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1195.4598480817815
-  },
-  {
-    "name": "Grok Code Fast 1",
-    "arena_name": "Grok Code Fast 1",
-    "arena_org": "xai",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1166.0947995333693
-  },
-  {
-    "name": "Devstral Medium (2507)",
-    "arena_name": "Devstral Medium (2507)",
-    "arena_org": "mistral",
-    "sources": {
-      "arena_webdev_elo": "arena"
-    },
-    "arena_webdev_elo": 1074.0083234947117
-  },
-  {
-    "name": "ERNIE-5.0-Preview (1220)",
-    "arena_name": "ERNIE-5.0-Preview (1220)",
-    "arena_org": "baidu",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1248.0059516358695
-  },
-  {
-    "name": "Qwen-VL-Max (2025-08-13)",
-    "arena_name": "Qwen-VL-Max (2025-08-13)",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1212.0470299187614
-  },
-  {
-    "name": "Qwen2.5-VL-32B-Instruct",
-    "arena_name": "Qwen2.5-VL-32B-Instruct",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1152.110448829767
-  },
-  {
-    "name": "Step-1o Vision 32K (High Res)",
-    "arena_name": "Step-1o Vision 32K (High Res)",
-    "arena_org": "stepfun",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1121.761457908741
-  },
-  {
-    "name": "Qwen2.5-VL-72B-Instruct",
-    "arena_name": "Qwen2.5-VL-72B-Instruct",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1107.3335105547028
-  },
-  {
-    "name": "Pixtral Large (2411)",
-    "arena_name": "Pixtral Large (2411)",
-    "arena_org": "mistral",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1089.3432830765587
-  },
-  {
-    "name": "Qwen-VL-Max (1119)",
-    "arena_name": "Qwen-VL-Max (1119)",
-    "arena_org": "alibaba",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1057.5377988441358
-  },
-  {
-    "name": "Step-1V 32K",
-    "arena_name": "Step-1V 32K",
-    "arena_org": "stepfun",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1045.9214739729448
-  },
-  {
-    "name": "Molmo 72B (0924)",
-    "arena_name": "Molmo 72B (0924)",
-    "arena_org": "allenai",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1012.2543791530591
-  },
-  {
-    "name": "InternVL2 26B",
-    "arena_name": "InternVL2 26B",
-    "arena_org": "opengvlab",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 1004.5222669577727
-  },
-  {
-    "name": "Llama 3.2 90B Vision Instruct",
-    "arena_name": "Llama 3.2 90B Vision Instruct",
-    "arena_org": "meta",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 999.6063238109987
-  },
-  {
-    "name": "Hunyuan Standard Vision (2024-12-31)",
-    "arena_name": "Hunyuan Standard Vision (2024-12-31)",
-    "arena_org": "tencent",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 999.0514118189751
-  },
-  {
-    "name": "Aya Vision 32B",
-    "arena_name": "Aya Vision 32B",
-    "arena_org": "cohere",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 995.5345415043205
-  },
-  {
-    "name": "Yi Vision",
-    "arena_name": "Yi Vision",
-    "arena_org": "zeroone-ai",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 977.6864156378073
-  },
-  {
-    "name": "Llama 3.2 11B Vision Instruct",
-    "arena_name": "Llama 3.2 11B Vision Instruct",
-    "arena_org": "meta",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 966.3353167051953
-  },
-  {
-    "name": "Molmo 7B-D (0924)",
-    "arena_name": "Molmo 7B-D (0924)",
-    "arena_org": "allenai",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 958.6572077995876
-  },
-  {
-    "name": "InternVL2 4B",
-    "arena_name": "InternVL2 4B",
-    "arena_org": "opengvlab",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 941.2713652873106
-  },
-  {
-    "name": "nvila-internal-15b-v1",
-    "arena_name": "nvila-internal-15b-v1",
-    "arena_org": "nvidia",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 940.105669478925
-  },
-  {
-    "name": "LLaVA 1.6 34B",
-    "arena_name": "LLaVA 1.6 34B",
-    "arena_org": "llava",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 936.4029010069623
-  },
-  {
-    "name": "CogVLM2 Llama3 Chat 19B",
-    "arena_name": "CogVLM2 Llama3 Chat 19B",
-    "arena_org": "zai",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 927.4966331886085
-  },
-  {
-    "name": "LLaVA-OneVision Qwen2 72B OV",
-    "arena_name": "LLaVA-OneVision Qwen2 72B OV",
-    "arena_org": "llava",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 922.7798167379306
-  },
-  {
-    "name": "MiniCPM-V 2.6",
-    "arena_name": "MiniCPM-V 2.6",
-    "arena_org": "openbmb",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 911.5749632561804
-  },
-  {
-    "name": "Phi-3 Vision 128K Instruct",
-    "arena_name": "Phi-3 Vision 128K Instruct",
-    "arena_org": "microsoft",
-    "sources": {
-      "arena_vision_elo": "arena"
-    },
-    "arena_vision_elo": 811.6752440813375
-  },
-  {
-    "name": "Amazon-Web-Search-Agent",
-    "arena_name": "Amazon-Web-Search-Agent",
-    "arena_org": "amazon",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1266.2877914285696
-  },
-  {
-    "name": "Claude Opus 4.6 (Search)",
-    "arena_name": "Claude Opus 4.6 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1251.6395703231008
-  },
-  {
-    "name": "GPT-5.5 (Search)",
-    "arena_name": "GPT-5.5 (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1246.394374330246
-  },
-  {
-    "name": "Claude Fable 5.1 (High)",
-    "arena_name": "Claude Fable 5.1 (High)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1236.761056614607
-  },
-  {
-    "name": "Claude Sonnet 4.6 (Search)",
-    "arena_name": "Claude Sonnet 4.6 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1220.2875754321683
-  },
-  {
-    "name": "Claude Opus 5.5 (Medium)",
-    "arena_name": "Claude Opus 5.5 (Medium)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1213.6024210596684
-  },
-  {
-    "name": "Gemini 3.1 Pro (Grounding)",
-    "arena_name": "Gemini 3.1 Pro (Grounding)",
-    "arena_org": "google",
-    "sources": {
-      "arena_search_elo": "arena",
-      "sb_score": "skillsbench"
-    },
-    "arena_search_elo": 1211.4194507704894,
-    "sb_score": 60.8,
-    "sb_lift": 24.8
-  },
-  {
-    "name": "Gemini 3 Pro (Grounding)",
-    "arena_name": "Gemini 3 Pro (Grounding)",
-    "arena_org": "google",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1206.7558606734942
-  },
-  {
-    "name": "GPT-5.2 (Search)",
-    "arena_name": "GPT-5.2 (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1206.6949970765083
-  },
-  {
-    "name": "GPT-5.1 (Search)",
-    "arena_name": "GPT-5.1 (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1199.3634995623638
-  },
-  {
-    "name": "GPT-5.4 (Search)",
-    "arena_name": "GPT-5.4 (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1197.9901970791325
-  },
-  {
-    "name": "Gemini 3 Flash (Grounding)",
-    "arena_name": "Gemini 3 Flash (Grounding)",
-    "arena_org": "google",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1195.1861169329359
-  },
-  {
-    "name": "Claude Sonnet 5 (Search)",
-    "arena_name": "Claude Sonnet 5 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1187.3162080727134
-  },
-  {
-    "name": "Claude Opus 4.5 (Search)",
-    "arena_name": "Claude Opus 4.5 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1179.151264545942
-  },
-  {
-    "name": "GPT-5.2 (Search, Non-Reasoning)",
-    "arena_name": "GPT-5.2 (Search, Non-Reasoning)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1171.9055064196746
-  },
-  {
-    "name": "Grok 4.1 Fast (Search)",
-    "arena_name": "Grok 4.1 Fast (Search)",
-    "arena_org": "xai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1171.7377064347809
-  },
-  {
-    "name": "Grok 4 Fast (Search)",
-    "arena_name": "Grok 4 Fast (Search)",
-    "arena_org": "xai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1170.7941865551672
-  },
-  {
-    "name": "Claude Sonnet 4.5 (Search)",
-    "arena_name": "Claude Sonnet 4.5 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1158.792563219589
-  },
-  {
-    "name": "Claude Opus 4.1 (Search)",
-    "arena_name": "Claude Opus 4.1 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1148.172667819886
-  },
-  {
-    "name": "o3 (Search)",
-    "arena_name": "o3 (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1144.4258539585835
-  },
-  {
-    "name": "Gemini 2.5 Pro (Grounding)",
-    "arena_name": "Gemini 2.5 Pro (Grounding)",
-    "arena_org": "google",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1143.292887860897
-  },
-  {
-    "name": "Grok 4 (Search)",
-    "arena_name": "Grok 4 (Search)",
-    "arena_org": "xai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1141.729460538147
-  },
-  {
-    "name": "Sonar Reasoning Pro (High)",
-    "arena_name": "Sonar Reasoning Pro (High)",
-    "arena_org": "perplexity",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1138.757358683989
-  },
-  {
-    "name": "GPT-5 (Search)",
-    "arena_name": "GPT-5 (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1133.0936761682685
-  },
-  {
-    "name": "Sonar Pro (High)",
-    "arena_name": "Sonar Pro (High)",
-    "arena_org": "perplexity",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1129.5518053473684
-  },
-  {
-    "name": "Claude Opus 4 (Search)",
-    "arena_name": "Claude Opus 4 (Search)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1126.8563837230408
-  },
-  {
-    "name": "Diffbot-Small-XL",
-    "arena_name": "Diffbot-Small-XL",
-    "arena_org": "diffbot",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1022.0002717662494
-  },
-  {
-    "name": "GPT-4o (Search)",
-    "arena_name": "GPT-4o (Search)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_search_elo": "arena"
-    },
-    "arena_search_elo": 1006.2385574312309
-  },
-  {
-    "name": "Claude Sonnet 5.5 (Max)",
-    "arena_name": "Claude Sonnet 5.5 (Max)",
-    "arena_org": "anthropic",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": 0.18210896592171896
-  },
-  {
-    "name": "GPT-6.1 Sol (Medium)",
-    "arena_name": "GPT-6.1 Sol (Medium)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": 0.10267292266041274
-  },
-  {
-    "name": "GPT-6.1 Terra (Medium)",
-    "arena_name": "GPT-6.1 Terra (Medium)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": 0.05001603435369811
-  },
-  {
-    "name": "Grok 4.6 (xHigh)",
-    "arena_name": "Grok 4.6 (xHigh)",
-    "arena_org": "xai",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": -0.0031446938193035534
-  },
-  {
-    "name": "GPT-6 Luna (Medium)",
-    "arena_name": "GPT-6 Luna (Medium)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": -0.04399994874571406
-  },
-  {
-    "name": "GPT-6 Luna (Low)",
-    "arena_name": "GPT-6 Luna (Low)",
-    "arena_org": "openai",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": -0.08889397391980876
-  },
-  {
-    "name": "Nemotron 3 Ultra",
-    "arena_name": "Nemotron 3 Ultra",
-    "arena_org": "nvidia",
-    "sources": {
-      "arena_agent_score": "arena"
-    },
-    "arena_agent_score": -0.22436206929280703
-  },
-  {
     "name": "gpt-3.5-turbo-0301",
     "aider_model": "gpt-3.5-turbo-0301",
     "aider_pass_rate": 0.504,
@@ -75621,6 +73623,14 @@
     }
   },
   {
+    "name": "Gemini 3.1 Pro",
+    "sb_score": 60.8,
+    "sb_lift": 24.8,
+    "sources": {
+      "sb_score": "skillsbench"
+    }
+  },
+  {
     "name": "Opus 4.8",
     "sb_score": 54.1,
     "sb_lift": 8.4,
@@ -75699,31 +73709,31 @@
   {
     "hf_id": "intfloat/e5-mistral-7b-instruct",
     "name": "e5-mistral-7b-instruct",
-    "mteb_avg": 70.58,
-    "mteb_retrieval": 58.58,
+    "mteb_avg": 58.42,
+    "mteb_retrieval": 31.78,
     "sources": {
-      "mteb_avg": "hf-readme",
-      "mteb_retrieval": "hf-readme"
+      "mteb_avg": "mteb",
+      "mteb_retrieval": "mteb"
     }
   },
   {
     "hf_id": "intfloat/multilingual-e5-large-instruct",
     "name": "multilingual-e5-large-instruct",
-    "mteb_avg": 77.46,
-    "mteb_retrieval": 52.47,
+    "mteb_avg": 64.25,
+    "mteb_retrieval": 52.24,
     "sources": {
-      "mteb_avg": "hf-readme",
-      "mteb_retrieval": "hf-readme"
+      "mteb_avg": "mteb",
+      "mteb_retrieval": "mteb"
     }
   },
   {
     "hf_id": "intfloat/multilingual-e5-large",
     "name": "multilingual-e5-large",
-    "mteb_avg": 72.48,
-    "mteb_retrieval": 51.43,
+    "mteb_avg": 57.04,
+    "mteb_retrieval": 41.6,
     "sources": {
-      "mteb_avg": "hf-readme",
-      "mteb_retrieval": "hf-readme"
+      "mteb_avg": "mteb",
+      "mteb_retrieval": "mteb"
     }
   },
   {
@@ -75791,13 +73801,10 @@
     }
   },
   {
-    "hf_id": "infly/inf-retriever-v1",
-    "name": "inf-retriever-v1",
-    "mteb_avg": 58.18,
-    "mteb_retrieval": 58.18,
+    "name": "Ki-OCR",
+    "ocr_omnidoc": 97.27,
     "sources": {
-      "mteb_avg": "hf-readme",
-      "mteb_retrieval": "hf-readme"
+      "ocr_omnidoc": "omnidocbench"
     }
   },
   {
