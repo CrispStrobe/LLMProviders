@@ -123,6 +123,12 @@ function apiEntry(m) {
     output_price_per_1m: perMillion(m.pricing?.completion),
     currency: 'USD',
   };
+  const cached = perMillion(m.pricing?.input_cache_read);
+  if (cached > 0) entry.cached_input_price_per_1m = cached;
+  // Nebius is EU-headquartered, but many models run only in US/UK regions.
+  // The verbose listing names them per model (country codes, e.g. US, ES, FI).
+  const regions = (m.regions || []).map((r) => r && r.country_code).filter(Boolean);
+  if (regions.length) entry.processing_regions = [...new Set(regions)];
   if (caps.length) entry.capabilities = caps;
   if (/^[^/\s]+\/[^/\s]+$/.test(m.id || '')) entry.hf_id = m.id;
   if (m.context_length) entry.context_window = m.context_length;

@@ -22,8 +22,7 @@
  * and German column labels.
  *
  * Prices are EUR per 1M tokens, except the ASR table which is EUR per minute
- * of audio. Note the page also publishes a cached-input column; the data
- * schema has no cached-price field, so it is not carried through.
+ * of audio. The cached-input column is carried as cached_input_price_per_1m.
  *
  * Source: https://hostyourai.com/pricing  (verified 2026-09-11, 30 models)
  */
@@ -34,6 +33,7 @@ const { getText } = require('../fetch-utils');
 const PRICING_URL = 'https://hostyourai.com/pricing';
 
 const RE_INPUT = /input|invoer|eingabe/i;
+const RE_CACHED = /cache/i;
 const RE_OUTPUT = /output|uitvoer|ausgabe/i;
 const RE_PER_MINUTE = /per minute|per minuut|pro minute/i;
 const RE_CONTEXT = /context|kontext/i;
@@ -124,9 +124,10 @@ async function fetchHostyourai() {
 
     const iContext = headers.findIndex((h) => RE_CONTEXT.test(h));
     const iMinute = headers.findIndex((h) => RE_PER_MINUTE.test(h));
-    // The cached-input column also matches RE_INPUT in some locales, so take
-    // the first input-ish column and the last output-ish one.
-    const iInput = headers.findIndex((h) => RE_INPUT.test(h));
+    // The cached-input column also matches RE_INPUT in some locales, so the
+    // input column is the first input-ish one that is not the cached one.
+    const iCached = headers.findIndex((h) => RE_CACHED.test(h));
+    const iInput = headers.findIndex((h, i) => RE_INPUT.test(h) && i !== iCached);
     const iOutput = headers.map((h) => RE_OUTPUT.test(h)).lastIndexOf(true);
 
     for (const cells of rows) {
@@ -158,6 +159,8 @@ async function fetchHostyourai() {
           entry.input_price_per_1m = input;
           entry.output_price_per_1m = output;
           if (caps.length) entry.capabilities = caps;
+          const cached = iCached >= 0 ? parsePrice(cells[iCached]) : undefined;
+          if (cached != null) entry.cached_input_price_per_1m = cached;
         }
       } else {
         continue;

@@ -16,6 +16,9 @@ interface Model {
   price_per_image?: number
   price_per_minute?: number
   audio_price_per_1m?: number
+  cached_input_price_per_1m?: number
+  processing_regions?: string[]
+  subscription_usage_multiplier?: number
   price_per_1m_tokens_30d?: number
   currency: string
   capabilities?: string[]
@@ -120,6 +123,12 @@ const normalizeName = (s?: string) =>
   (s || '').toLowerCase().replace(/[-_.]/g, ' ').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
 
 const EXCHANGE_RATE_EUR_TO_USD = 1.05
+
+// EU + EEA + adequacy countries commonly used for processing (ISO 3166-1).
+const EU_EEA_CODES = new Set([
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT',
+  'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'CH',
+])
 
 const CAP_ICON: Record<string, string> = {
   // Input Modalities
@@ -293,6 +302,13 @@ function App() {
     const isEU = provider.region === 'EU' || hq === 'germany' || hq === 'france' || hq === 'netherlands';
     const isUS = hq === 'usa' || provider.region === 'US';
     const isEEA = provider.region === 'EEA Equivalent' || hq === 'switzerland';
+
+    // An EU company can still run a model outside the EU/EEA (Nebius lists
+    // regions per model). Known non-EU processing outranks the HQ.
+    const regions = model?.processing_regions || [];
+    if (regions.length && !regions.some((c) => EU_EEA_CODES.has(c))) {
+      return isEU || isEEA ? 'EU/non-EU DC' : isUS ? 'US' : 'Other';
+    }
 
     // Model-level override for OpenRouter or similar aggregators
     const hasEuEndpoint = model?.capabilities?.includes('eu-endpoint') || provider.eu_endpoints;
@@ -554,6 +570,7 @@ function App() {
           <option value="all">All Jurisdictions</option>
           <option value="EU">EU (Sovereign)</option>
           <option value="EEA">EEA (Swiss/EEA)</option>
+          <option value="EU/non-EU DC">EU company, non-EU processing</option>
           <option value="US/EU">US/EU (EU Endpoint)</option>
           <option value="US">US (Cloud Act)</option>
           <option value="Other">Other</option>
@@ -685,6 +702,16 @@ function App() {
                         : model.price_per_minute !== undefined
                         ? `${formatPrice(model.price_per_minute, model.currency)}/min`
                         : formatPrice(model.input_price_per_1m, model.currency)}
+                      {model.cached_input_price_per_1m !== undefined && (
+                        <div className="price-subtext" title="Cached input (prompt cache read) price">
+                          cached {formatPrice(model.cached_input_price_per_1m, model.currency)}
+                        </div>
+                      )}
+                      {model.subscription_usage_multiplier !== undefined && (
+                        <div className="price-subtext" title="Flat-rate plan: tokens of this model count this many times against the monthly pool">
+                          plan ×{model.subscription_usage_multiplier}
+                        </div>
+                      )}
                       {model.audio_price_per_1m !== undefined && (
                         <div className="price-subtext" title="Audio token price">
                           {CAP_ICON.audio} {formatPrice(model.audio_price_per_1m, model.currency)}/M
