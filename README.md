@@ -21,13 +21,16 @@ Compare pricing, capabilities, and benchmark scores across LLM providers — wit
 | IONOS | EU 🇩🇪 | GDPR-compliant, sovereign |
 | Infomaniak | EU 🇨🇭 | Swiss, GDPR-compliant |
 | Langdock | EU 🇩🇪 | GDPR-compliant, sovereign |
-| Nebius | EU 🇫🇮 | GDPR-compliant |
+| Nebius | EU 🇳🇱 | EU company, but many models run in US/UK regions — see the caveat below |
 | Scaleway | EU 🇫🇷 | GDPR-compliant |
 | OVHcloud | EU 🇫🇷 | GDPR-compliant, sovereign, pay-per-token |
 | STACKIT | EU 🇩🇪 | Schwarz Group, fully sovereign (no US hyperscaler) |
 | Nscale | EEA 🇬🇧/🇳🇴 | UK HQ, EEA (Norway) hosting, pay-per-token — **needs `NSCALE_TOKEN` or stays empty** |
 | EUrouter | EU 🇳🇱 | EUrouter B.V., Amsterdam; EU-only sub-processors. Routes across EU providers — but see the caveat below |
 | HostYourAI | EU 🇳🇱 | HostYourAI B.V.; open models on EU GPUs via vLLM, DPA + EU Sovereignty Mode |
+| Hetzner | EU 🇩🇪 | Hetzner Inference API; own German data centres, zero retention, cached-input prices |
+| Regolo | EU 🇮🇹 | Seeweb S.r.l.; Italian data centres, pay-per-token or flat-rate plans (see below) |
+| TensorX | EU 🇮🇪 | TensorX Ltd, Dublin; GPUs in Helsinki and Dublin, cached-input prices |
 | Mistral AI | EU 🇫🇷 | GDPR-compliant |
 | Black Forest Labs | EU 🇩🇪 | FLUX image models |
 | OpenRouter | US | Aggregator, 400+ models public |
@@ -46,8 +49,20 @@ Things the numbers alone do not tell you, worth knowing before choosing on price
   rather than hidden behind the provider-level flag.
 - **HostYourAI is per-token only here.** Its dedicated GPU (per hour) and
   private deployment (per month) tiers are capacity rentals this schema has no
-  unit for, so they are not represented. Its published cached-input column is
-  also dropped — there is no cached-price field yet.
+  unit for, so they are not represented.
+- **Nebius is EU-headquartered, but not every model runs in the EU.** Its API
+  names the processing region per model, and many run only in `us-north1` or
+  the UK. Those are stored in `processing_regions` and shown with the status
+  *EU/non-EU DC* (filter: "EU company, non-EU processing") instead of *EU*.
+  Example: DeepSeek V4.1 Flash 1017 runs in the US, its `-fast` variant in
+  Spain (`eu-south1`).
+- **TensorX hosts in the EU, but has US-owned sub-processors** (AWS
+  eu-west-1, Cloudflare, Stripe). GPU hosting itself is Verda (Helsinki) and
+  Digital Realty (Dublin). Read its DPA before treating it as sovereign.
+- **Regolo's prompt cache is fast, not cheap.** Regolo caches prompt prefixes
+  (much lower latency on repeated context) but publishes no cached-input
+  price: cached tokens are billed, and count against plan pools, like any
+  other input.
 - **Groq no longer publishes a rate for its flagship Llamas.**
   `llama-3.1-8b-instant`, `llama-3.3-70b-versatile` and MiniMax are
   "Contact Sales", so they are absent rather than guessed. Aggregators may
@@ -55,6 +70,49 @@ Things the numbers alone do not tell you, worth knowing before choosing on price
 - **Currencies are carried, not converted.** Models keep the currency their
   provider bills in (EUR/USD/CHF); EUrouter mixes EUR and USD within one
   catalog.
+
+## Cached input matters for agents
+
+Coding agents re-send their whole context on every turn, so most of their
+input is a prompt-cache hit. Where a provider publishes a cached-input
+(cache-read) price it is stored as `cached_input_price_per_1m` and shown under
+the input price. For agent workloads it often decides the bill more than the
+list price does. An example coding-agent month with DeepSeek V4.1 Flash, 1.62B
+tokens of which 97% were cache reads (41M new input, 1.576B cache reads, 3.1M
+output), costs at list prices:
+
+| Provider | Cached input /1M | That month |
+|---|---|---|
+| Nebius (`-fast`, eu-south1) | $0.012 | ~$51 |
+| TensorX | $0.13 | ~$230 |
+| Scaleway | €0.12 | ~€219 |
+| Regolo (no cache price) | billed as input | ~€733 |
+
+Ordinary chat or document work sends mostly new input, so there the list
+input price is what counts.
+
+## Flat-rate plans (not in the table)
+
+Monthly subscriptions have no per-token price, so the table cannot carry
+them. As of December 2026:
+
+| Plan | Price / month | What you get | Jurisdiction |
+|---|---|---|---|
+| [Regolo](https://regolo.ai/pricing/) Core · Boost · Pro · Scale | €39 · €89 · €169 · €319 (excl. VAT) | 600M · 1.5B · 3B · 6B tokens per month, capped at 20M · 50M · 100M · 200M per day; all chat models in the table | EU 🇮🇹 |
+| [Mistral](https://mistral.ai/pricing) Pro (Vibe, formerly Le Chat) | $14.99 | Vibe app and CLI with Mistral Large 4 / Medium 3.5, plus Mistral-hosted GLM-5.3 (+Flash) and DeepSeek V4.1 Flash 1017 (preview); limits not published, pay-as-you-go beyond them | EU 🇫🇷 |
+| [OpenCode Go](https://opencode.ai/go) | $10 (Go Plus $40) | Open-weight coding models for the opencode client; rolling 5-hour / weekly / monthly limits, reportedly about $60 of list-price usage per month | not EU-bound |
+| ClinePass, Chutes Plus, Command Code GOAT | ~$10 | Open-weight coding models, comparable to OpenCode Go | not EU-bound |
+| Z.ai GLM Coding Plan | from ~$18 | GLM-5.3 and GLM-5.3-Flash only | CN |
+
+**Plan tokens are weighted.** Regolo publishes a `usage_multiplier` per model
+in its public `/v1/models` listing, stored here as
+`subscription_usage_multiplier` and shown as "plan ×n". A GLM-5.3 token
+(×5) uses five tokens of the pool, so Core's 600M tokens are 120M GLM-5.3
+tokens (≈ €0.33 per 1M) or 200M DeepSeek V4.1 Flash tokens (≈ €0.20 per 1M),
+not 600M at €0.065. Cache hits count in full (see above).
+
+Subscription terms are usually for one person's interactive use, so check
+them before putting a multi-user service behind one.
 
 ## Benchmark Sources
 
@@ -93,6 +151,9 @@ Fetcher scripts pull live pricing from each provider and update `data/providers.
 npm run fetch               # all providers
 npm run fetch:eurouter      # EUrouter
 npm run fetch:hostyourai    # HostYourAI
+npm run fetch:hetzner       # Hetzner
+npm run fetch:regolo        # Regolo
+npm run fetch:tensorx       # TensorX
 npm run fetch:openrouter    # OpenRouter
 npm run fetch:requesty      # Requesty
 npm run fetch:nebius        # Nebius
@@ -139,6 +200,9 @@ NSCALE_TOKEN=...           # REQUIRED for Nscale — its catalog is only behind
                            #   NSCALE_API_KEY is accepted as an alias
 OPENROUTER_API_KEY=...     # optional; unlocks the full catalog vs public subset
 GROQ_API_KEY=...           # optional; adds context windows to Groq models
+NEBIUS_API_KEY=...         # needed for Nebius since its public page blocks
+                           #   automated clients; also adds cached-input
+                           #   prices and per-model processing regions
 REQUESTY_API_KEY=...       # optional; Requesty currently returns its catalog
                            #   publicly, so this is not needed today
 ```

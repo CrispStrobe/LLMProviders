@@ -49,6 +49,9 @@ const CHECKS = [
   { key: 'nscale',            min: 5,   keyEnv: ['NSCALE_TOKEN', 'NSCALE_API_KEY'] },
   { key: 'eurouter',          min: 80,  keyEnv: null },
   { key: 'hostyourai',        min: 15,  keyEnv: null },
+  { key: 'hetzner',           min: 2,   keyEnv: null },
+  { key: 'regolo',            min: 6,   keyEnv: null },
+  { key: 'tensorx',           min: 6,   keyEnv: null },
   { key: 'requesty',          min: 40,  keyEnv: null },
   { key: 'openrouter',        min: 80,  keyEnv: null },
 ];

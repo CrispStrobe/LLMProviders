@@ -18,6 +18,9 @@ const FETCHER_MODULES = {
   nscale: require('./providers/nscale'),
   eurouter: require('./providers/eurouter'),
   hostyourai: require('./providers/hostyourai'),
+  hetzner: require('./providers/hetzner'),
+  regolo: require('./providers/regolo'),
+  tensorx: require('./providers/tensorx'),
   openrouter: require('./providers/openrouter'),
   requesty: require('./providers/requesty'),
   nebius: require('./providers/nebius'),
@@ -62,6 +65,10 @@ function updateProviderModels(providers, providerName, models) {
       ollama_id: newModel.ollama_id || existing.ollama_id,
       hf_private: newModel.hf_private ?? existing.hf_private,
       audio_price_per_1m: newModel.audio_price_per_1m || existing.audio_price_per_1m,
+      // Cached-input price and processing regions come from the live source
+      // only; a model that loses them upstream must not keep stale values.
+      cached_input_price_per_1m: newModel.cached_input_price_per_1m,
+      processing_regions: newModel.processing_regions,
       hf_validated_at: existing.hf_validated_at,
       hf_status: existing.hf_status,
       capabilities: (newModel.capabilities && newModel.capabilities.length > 0) 
