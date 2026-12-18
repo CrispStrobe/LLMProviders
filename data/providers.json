@@ -92,7 +92,7 @@
           "hf_private": false
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:31.308Z"
+      "lastUpdated": "2026-12-18T11:43:59.172Z"
     },
     {
       "name": "Infomaniak",
@@ -198,6 +198,24 @@
           "capabilities": [
             "reasoning"
           ]
+        },
+        {
+          "name": "GLM-5.3-Flash",
+          "type": "chat",
+          "currency": "CHF",
+          "input_price_per_1m": 0.1,
+          "output_price_per_1m": 0.4,
+          "canonical_id": "glm-5-3-flash",
+          "size_b": 321.3,
+          "size_source": "hf-total",
+          "hf_id": "zai-org/GLM-5.3-Flash",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "hf_private": false
         },
         {
           "name": "bge-reranker-v2-m3",
@@ -313,7 +331,7 @@
           "canonical_id": "photomaker"
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:30.407Z"
+      "lastUpdated": "2026-12-18T11:43:58.810Z"
     },
     {
       "name": "Langdock",
@@ -326,7 +344,7 @@
         {
           "name": "DeepSeek v3.1",
           "type": "chat",
-          "input_price_per_1m": 0.93,
+          "input_price_per_1m": 0.92,
           "output_price_per_1m": 3.68,
           "currency": "EUR",
           "provider_upstream": "deepseek",
@@ -363,8 +381,8 @@
         {
           "name": "Fable 5",
           "type": "chat",
-          "input_price_per_1m": 10.29,
-          "output_price_per_1m": 51.43,
+          "input_price_per_1m": 10.26,
+          "output_price_per_1m": 51.32,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "fable-5",
@@ -373,8 +391,8 @@
         {
           "name": "Fable 5.1",
           "type": "chat",
-          "input_price_per_1m": 10.29,
-          "output_price_per_1m": 51.43,
+          "input_price_per_1m": 10.26,
+          "output_price_per_1m": 51.32,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "fable-5-1",
@@ -383,8 +401,8 @@
         {
           "name": "Fable 5.2",
           "type": "chat",
-          "input_price_per_1m": 8.23,
-          "output_price_per_1m": 41.14,
+          "input_price_per_1m": 8.21,
+          "output_price_per_1m": 41.05,
           "currency": "EUR",
           "context_window": 300000,
           "provider_upstream": "anthropic",
@@ -394,7 +412,7 @@
           "name": "Gemini 3.1 Pro Preview",
           "type": "chat",
           "input_price_per_1m": 1.87,
-          "output_price_per_1m": 11.22,
+          "output_price_per_1m": 11.2,
           "currency": "EUR",
           "provider_upstream": "google",
           "capabilities": [
@@ -413,7 +431,7 @@
           "name": "Gemini 3.5 Flash",
           "type": "chat",
           "input_price_per_1m": 1.54,
-          "output_price_per_1m": 9.26,
+          "output_price_per_1m": 9.24,
           "currency": "EUR",
           "provider_upstream": "google",
           "canonical_id": "gemini-3-5-flash",
@@ -432,7 +450,7 @@
           "name": "Gemini 3.8 Flash",
           "type": "chat",
           "input_price_per_1m": 0.77,
-          "output_price_per_1m": 3.86,
+          "output_price_per_1m": 3.85,
           "currency": "EUR",
           "provider_upstream": "google",
           "canonical_id": "gemini-3-8-flash",
@@ -451,7 +469,7 @@
           "name": "Gemini 3 Flash Preview",
           "type": "chat",
           "input_price_per_1m": 0.47,
-          "output_price_per_1m": 2.81,
+          "output_price_per_1m": 2.8,
           "currency": "EUR",
           "provider_upstream": "google",
           "canonical_id": "gemini-3-flash",
@@ -470,8 +488,8 @@
         {
           "name": "Gemini 4 Argon",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "context_window": 200000,
           "provider_upstream": "google",
@@ -489,8 +507,8 @@
         {
           "name": "Gemini 4 Carbon",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "context_window": 200000,
           "provider_upstream": "google",
@@ -510,7 +528,7 @@
           "name": "Gemini 4 Hydrogen",
           "type": "chat",
           "input_price_per_1m": 1.54,
-          "output_price_per_1m": 7.71,
+          "output_price_per_1m": 7.7,
           "currency": "EUR",
           "context_window": 200000,
           "provider_upstream": "google",
@@ -529,8 +547,8 @@
         {
           "name": "Gemini 4 Neon",
           "type": "chat",
-          "input_price_per_1m": 3.09,
-          "output_price_per_1m": 15.43,
+          "input_price_per_1m": 3.08,
+          "output_price_per_1m": 15.39,
           "currency": "EUR",
           "context_window": 200000,
           "provider_upstream": "google",
@@ -550,7 +568,7 @@
           "name": "GPT-5.1",
           "type": "chat",
           "input_price_per_1m": 1.17,
-          "output_price_per_1m": 9.35,
+          "output_price_per_1m": 9.33,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-1",
@@ -566,7 +584,7 @@
           "name": "GPT-5.1 Thinking Fast",
           "type": "chat",
           "input_price_per_1m": 1.17,
-          "output_price_per_1m": 9.35,
+          "output_price_per_1m": 9.33,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-1-fast",
@@ -575,8 +593,8 @@
         {
           "name": "GPT-5.2",
           "type": "chat",
-          "input_price_per_1m": 1.64,
-          "output_price_per_1m": 13.09,
+          "input_price_per_1m": 1.63,
+          "output_price_per_1m": 13.06,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-2",
@@ -592,8 +610,8 @@
         {
           "name": "GPT-5.2 Pro",
           "type": "chat",
-          "input_price_per_1m": 19.64,
-          "output_price_per_1m": 157.08,
+          "input_price_per_1m": 19.59,
+          "output_price_per_1m": 156.74,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-2-pro",
@@ -609,7 +627,7 @@
           "name": "GPT-5.4",
           "type": "chat",
           "input_price_per_1m": 2.57,
-          "output_price_per_1m": 15.43,
+          "output_price_per_1m": 15.39,
           "currency": "EUR",
           "provider_upstream": "openai",
           "capabilities": [
@@ -626,7 +644,7 @@
           "name": "GPT-5.4 Mini",
           "type": "chat",
           "input_price_per_1m": 0.77,
-          "output_price_per_1m": 4.63,
+          "output_price_per_1m": 4.62,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-4-mini",
@@ -642,8 +660,8 @@
         {
           "name": "GPT-5.5",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 30.86,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 30.79,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-5",
@@ -676,8 +694,8 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 30.86,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 30.79,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-6-sol",
@@ -693,8 +711,8 @@
         {
           "name": "GPT-5.6 Terra",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 12.34,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 12.32,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-5-6-terra",
@@ -710,8 +728,8 @@
         {
           "name": "GPT-6.1 Sol",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "context_window": 270000,
           "provider_upstream": "openai",
@@ -728,7 +746,7 @@
           "name": "GPT-6.1 Terra",
           "type": "chat",
           "input_price_per_1m": 1.03,
-          "output_price_per_1m": 5.14,
+          "output_price_per_1m": 5.13,
           "currency": "EUR",
           "context_window": 270000,
           "provider_upstream": "openai",
@@ -744,8 +762,8 @@
         {
           "name": "GPT-6.2 Astra",
           "type": "chat",
-          "input_price_per_1m": 8.23,
-          "output_price_per_1m": 41.14,
+          "input_price_per_1m": 8.21,
+          "output_price_per_1m": 41.05,
           "currency": "EUR",
           "context_window": 270000,
           "provider_upstream": "openai",
@@ -761,8 +779,8 @@
         {
           "name": "GPT-6.2 Sol",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "context_window": 270000,
           "provider_upstream": "openai",
@@ -778,8 +796,8 @@
         {
           "name": "GPT-6.3 Astra",
           "type": "chat",
-          "input_price_per_1m": 8.23,
-          "output_price_per_1m": 41.14,
+          "input_price_per_1m": 8.21,
+          "output_price_per_1m": 41.05,
           "currency": "EUR",
           "context_window": 270000,
           "provider_upstream": "openai",
@@ -795,8 +813,8 @@
         {
           "name": "GPT-6 Astra",
           "type": "chat",
-          "input_price_per_1m": 10.29,
-          "output_price_per_1m": 51.43,
+          "input_price_per_1m": 10.26,
+          "output_price_per_1m": 51.32,
           "currency": "EUR",
           "provider_upstream": "openai",
           "canonical_id": "gpt-6-astra",
@@ -828,8 +846,8 @@
         {
           "name": "GPT-6 Sol",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "context_window": 270000,
           "provider_upstream": "openai",
@@ -846,7 +864,7 @@
           "name": "GPT oss (120b)",
           "type": "chat",
           "input_price_per_1m": 0.28,
-          "output_price_per_1m": 2.34,
+          "output_price_per_1m": 2.33,
           "currency": "EUR",
           "size_b": 120,
           "provider_upstream": "openai",
@@ -858,7 +876,7 @@
           "name": "Haiku 4.5",
           "type": "chat",
           "input_price_per_1m": 1.03,
-          "output_price_per_1m": 5.14,
+          "output_price_per_1m": 5.13,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "haiku-4-5",
@@ -875,6 +893,38 @@
           "provider_upstream": "anthropic",
           "canonical_id": "haiku-5-5",
           "hf_private": true
+        },
+        {
+          "name": "Mistral 5 Flash",
+          "type": "chat",
+          "input_price_per_1m": 0.22,
+          "output_price_per_1m": 0.62,
+          "currency": "EUR",
+          "context_window": 270000,
+          "provider_upstream": "mistral",
+          "canonical_id": "mistral-5-flash",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ]
+        },
+        {
+          "name": "Mistral 5 Nano",
+          "type": "chat",
+          "input_price_per_1m": 0.11,
+          "output_price_per_1m": 0.31,
+          "currency": "EUR",
+          "context_window": 270000,
+          "provider_upstream": "mistral",
+          "canonical_id": "mistral-5-nano",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ]
         },
         {
           "name": "Mistral Large 3",
@@ -915,8 +965,8 @@
         {
           "name": "Opus 4.5",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 25.71,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 25.66,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "opus-4-5",
@@ -926,8 +976,8 @@
         {
           "name": "Opus 4.6",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 25.71,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 25.66,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "opus-4-6",
@@ -937,8 +987,8 @@
         {
           "name": "Opus 4.7",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 25.71,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 25.66,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "opus-4-7",
@@ -948,8 +998,8 @@
         {
           "name": "Opus 4.8",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 25.71,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 25.66,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "opus-4-8",
@@ -959,8 +1009,8 @@
         {
           "name": "Opus 5",
           "type": "chat",
-          "input_price_per_1m": 5.14,
-          "output_price_per_1m": 25.71,
+          "input_price_per_1m": 5.13,
+          "output_price_per_1m": 25.66,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "opus-5",
@@ -971,7 +1021,7 @@
           "name": "Opus 5.5",
           "type": "chat",
           "input_price_per_1m": 4.11,
-          "output_price_per_1m": 20.57,
+          "output_price_per_1m": 20.53,
           "currency": "EUR",
           "context_window": 300000,
           "provider_upstream": "anthropic",
@@ -981,8 +1031,8 @@
         {
           "name": "Sonnet 4.6",
           "type": "chat",
-          "input_price_per_1m": 3.09,
-          "output_price_per_1m": 15.43,
+          "input_price_per_1m": 3.08,
+          "output_price_per_1m": 15.39,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "sonnet-4-6",
@@ -992,8 +1042,8 @@
         {
           "name": "Sonnet 5",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "provider_upstream": "anthropic",
           "canonical_id": "sonnet-5",
@@ -1003,8 +1053,8 @@
         {
           "name": "Sonnet 5.5",
           "type": "chat",
-          "input_price_per_1m": 2.06,
-          "output_price_per_1m": 10.29,
+          "input_price_per_1m": 2.05,
+          "output_price_per_1m": 10.26,
           "currency": "EUR",
           "context_window": 300000,
           "provider_upstream": "anthropic",
@@ -1012,7 +1062,7 @@
           "hf_private": true
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:28.417Z"
+      "lastUpdated": "2026-12-18T11:43:57.582Z"
     },
     {
       "name": "Requesty",
@@ -1694,6 +1744,20 @@
           "hf_private": false
         },
         {
+          "name": "mistral/mistral-5-nano",
+          "type": "vision",
+          "input_price_per_1m": 0.105,
+          "output_price_per_1m": 0.3,
+          "currency": "USD",
+          "capabilities": [
+            "vision",
+            "reasoning",
+            "tools"
+          ],
+          "context_window": 1048576,
+          "canonical_id": "mistral-5-nano"
+        },
+        {
           "name": "vertex/claude-haiku-5-5",
           "type": "vision",
           "input_price_per_1m": 0.11,
@@ -2058,6 +2122,20 @@
         },
         {
           "name": "fireworks/deepseek-v4.1-flash-1214",
+          "type": "vision",
+          "input_price_per_1m": 0.15,
+          "output_price_per_1m": 0.6,
+          "currency": "USD",
+          "capabilities": [
+            "vision",
+            "reasoning",
+            "tools"
+          ],
+          "context_window": 1048576,
+          "canonical_id": "deepseek-flash"
+        },
+        {
+          "name": "inceptron/deepseek-v4.1-flash-1214",
           "type": "vision",
           "input_price_per_1m": 0.15,
           "output_price_per_1m": 0.6,
@@ -2729,6 +2807,20 @@
           "hf_private": false
         },
         {
+          "name": "mistral/mistral-5-flash",
+          "type": "vision",
+          "input_price_per_1m": 0.21,
+          "output_price_per_1m": 0.6,
+          "currency": "USD",
+          "capabilities": [
+            "vision",
+            "reasoning",
+            "tools"
+          ],
+          "context_window": 1048576,
+          "canonical_id": "mistral-5-flash"
+        },
+        {
           "name": "fireworks/deepseek-v4.1-flash",
           "type": "vision",
           "input_price_per_1m": 0.22,
@@ -3129,24 +3221,6 @@
           "size_b": 594.1,
           "size_source": "hf-total",
           "hf_id": "thinkingmachines/Inkling-2-Small",
-          "hf_private": false
-        },
-        {
-          "name": "tensorx/minimax-m3.1-flash",
-          "type": "vision",
-          "input_price_per_1m": 0.3,
-          "output_price_per_1m": 1.2,
-          "currency": "USD",
-          "capabilities": [
-            "vision",
-            "reasoning",
-            "tools"
-          ],
-          "context_window": 1048576,
-          "canonical_id": "minimax-m3-1-flash",
-          "size_b": 220.5,
-          "size_source": "hf-total",
-          "hf_id": "MiniMaxAI/MiniMax-M3.1-Flash",
           "hf_private": false
         },
         {
@@ -5409,11 +5483,12 @@
         },
         {
           "name": "tencent/glm-5.3",
-          "type": "chat",
+          "type": "vision",
           "input_price_per_1m": 1.4,
           "output_price_per_1m": 4.4,
           "currency": "USD",
           "capabilities": [
+            "vision",
             "reasoning",
             "tools"
           ],
@@ -5708,23 +5783,6 @@
           "size_b": 753.3,
           "size_source": "hf-total",
           "hf_id": "zai-org/GLM-5.3",
-          "hf_private": false
-        },
-        {
-          "name": "tensorx/deepseek-v4-pro-0813",
-          "type": "chat",
-          "input_price_per_1m": 1.75,
-          "output_price_per_1m": 3.5,
-          "currency": "USD",
-          "capabilities": [
-            "reasoning",
-            "tools"
-          ],
-          "context_window": 1048576,
-          "canonical_id": "deepseek-pro",
-          "size_b": 1650.5,
-          "size_source": "hf-total",
-          "hf_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
           "hf_private": false
         },
         {
@@ -6406,19 +6464,6 @@
           ],
           "context_window": 1050000,
           "canonical_id": "gpt-5-6-terra"
-        },
-        {
-          "name": "tensorx/qwen3.8",
-          "type": "chat",
-          "input_price_per_1m": 2.5,
-          "output_price_per_1m": 6,
-          "currency": "USD",
-          "capabilities": [
-            "reasoning",
-            "tools"
-          ],
-          "context_window": 1000000,
-          "canonical_id": "qwen3-8"
         },
         {
           "name": "openai/gpt-5.6-sol",
@@ -7456,7 +7501,7 @@
           "canonical_id": "gpt-5-4-pro"
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:27.458Z"
+      "lastUpdated": "2026-12-18T11:43:56.994Z"
     },
     {
       "name": "Nebius",
@@ -7959,7 +8004,7 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:27.950Z"
+      "lastUpdated": "2026-12-18T11:43:57.292Z"
     },
     {
       "name": "Scaleway",
@@ -8216,7 +8261,7 @@
           "hf_private": false
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:17.008Z"
+      "lastUpdated": "2026-12-18T11:43:49.454Z"
     },
     {
       "name": "OVHcloud",
@@ -8461,7 +8506,7 @@
           "name": "Qwen3Guard-Gen-8B",
           "type": "chat",
           "currency": "EUR",
-          "input_price_per_1m": 0,
+          "input_price_per_1m": 0.1,
           "output_price_per_1m": 0,
           "hf_id": "Qwen/Qwen3Guard-Gen-8B",
           "size_b": 8,
@@ -8595,7 +8640,7 @@
           "name": "Qwen3Guard-Gen-0.6B",
           "type": "chat",
           "currency": "EUR",
-          "input_price_per_1m": 0,
+          "input_price_per_1m": 0.01,
           "output_price_per_1m": 0,
           "hf_id": "Qwen/Qwen3Guard-Gen-0.6B",
           "size_b": 0.6,
@@ -8621,7 +8666,7 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:17.460Z"
+      "lastUpdated": "2026-12-18T11:43:49.807Z"
     },
     {
       "name": "STACKIT",
@@ -8766,7 +8811,7 @@
           "hf_private": false
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:18.249Z"
+      "lastUpdated": "2026-12-18T11:43:50.908Z"
     },
     {
       "name": "Nscale",
@@ -9337,7 +9382,7 @@
           ],
           "context_window": 16384,
           "hf_id": "Cloudflare/clef-flash",
-          "provider_upstream": "Melious, OVHcloud, Berget AI AB, Regolo",
+          "provider_upstream": "Melious, OVHcloud, Berget AI AB, Tensorix, Regolo",
           "canonical_id": "clef-flash",
           "size_b": 9.4,
           "size_source": "hf-total",
@@ -9464,6 +9509,27 @@
           "hf_private": false
         },
         {
+          "name": "qwen3.8-27b",
+          "type": "vision",
+          "currency": "USD",
+          "input_price_per_1m": 0.06,
+          "output_price_per_1m": 0.36,
+          "display_name": "Qwen3.8 27B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "context_window": 262144,
+          "hf_id": "Qwen/Qwen3.8-27B",
+          "provider_upstream": "AKI.IO, OVHcloud, Regolo, Entrim, Melious, Scaleway, FlexAI, IONOS Cloud, Tensorix",
+          "size_b": 27,
+          "canonical_id": "qwen3-8-27b",
+          "hf_private": false
+        },
+        {
           "name": "deepseek-v4.1-flash-1214",
           "type": "chat",
           "currency": "EUR",
@@ -9475,7 +9541,7 @@
             "eu-endpoint"
           ],
           "context_window": 1048576,
-          "provider_upstream": "Berget AI AB, Lyceum Technology GmbH, Tensorix, GreenPT, AKI.IO, Verda, Entrim, Sference",
+          "provider_upstream": "Berget AI AB, Tensorix, Lyceum Technology GmbH, GreenPT, AKI.IO, Verda, Entrim, Sference",
           "canonical_id": "deepseek-flash"
         },
         {
@@ -9493,7 +9559,7 @@
           ],
           "context_window": 1048576,
           "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "provider_upstream": "Scaleway, Entrim, Regolo, Mistral AI, Verda, Melious, Sference, AKI.IO, Lyceum Technology GmbH, GreenPT, Tensorix",
+          "provider_upstream": "Scaleway, Entrim, Regolo, Mistral AI, Verda, Melious, AKI.IO, Lyceum Technology GmbH, GreenPT, Tensorix",
           "canonical_id": "deepseek-flash",
           "size_b": 763.2,
           "size_source": "hf-total",
@@ -9780,25 +9846,18 @@
           "hf_private": false
         },
         {
-          "name": "qwen3.8-27b",
-          "type": "vision",
+          "name": "mammoth-1",
+          "type": "chat",
           "currency": "USD",
           "input_price_per_1m": 0.1,
-          "output_price_per_1m": 0.4,
-          "display_name": "Qwen3.8 27B",
+          "output_price_per_1m": 0,
+          "display_name": "Mammoth 1",
           "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning",
             "eu-endpoint"
           ],
-          "context_window": 262144,
-          "hf_id": "Qwen/Qwen3.8-27B",
-          "provider_upstream": "Tensorix, AKI.IO, OVHcloud, Regolo, Entrim, Melious, Scaleway, FlexAI, IONOS Cloud",
-          "size_b": 27,
-          "canonical_id": "qwen3-8-27b",
-          "hf_private": false
+          "context_window": 16384,
+          "provider_upstream": "Sference",
+          "canonical_id": "mammoth-1"
         },
         {
           "name": "bge-reranker-v2-m3",
@@ -9834,7 +9893,7 @@
           ],
           "context_window": 1048576,
           "hf_id": "zai-org/GLM-5.3-Flash",
-          "provider_upstream": "Entrim, Melious, Mistral AI, Hetzner, Berget AI AB, Sference, Lyceum Technology GmbH, GreenPT, Tensorix, Inceptron",
+          "provider_upstream": "Entrim, Melious, Mistral AI, Hetzner, Inceptron, Berget AI AB, Sference, GreenPT, Tensorix, Lyceum Technology GmbH",
           "canonical_id": "glm-5-3-flash",
           "size_b": 321.3,
           "size_source": "hf-total",
@@ -9979,6 +10038,21 @@
           "context_window": 1047576,
           "provider_upstream": "Microsoft Foundry",
           "canonical_id": "gpt-4-1-nano"
+        },
+        {
+          "name": "mistral-5-nano",
+          "type": "chat",
+          "currency": "USD",
+          "input_price_per_1m": 0.1155,
+          "output_price_per_1m": 0.33,
+          "display_name": "Mistral 5 Nano",
+          "capabilities": [
+            "tools",
+            "eu-endpoint"
+          ],
+          "context_window": 1048576,
+          "provider_upstream": "Mistral AI",
+          "canonical_id": "mistral-5-nano"
         },
         {
           "name": "gpt-6-luna",
@@ -10367,7 +10441,7 @@
             "eu-endpoint"
           ],
           "context_window": 16384,
-          "provider_upstream": "Melious",
+          "provider_upstream": "Melious, Tensorix, Sference",
           "canonical_id": "clef",
           "hf_id": "Cloudflare/clef",
           "size_b": 27.4,
@@ -10490,6 +10564,21 @@
           "canonical_id": "gpt-5-6-luna"
         },
         {
+          "name": "mistral-5-flash",
+          "type": "chat",
+          "currency": "USD",
+          "input_price_per_1m": 0.231,
+          "output_price_per_1m": 0.66,
+          "display_name": "Mistral 5 Flash",
+          "capabilities": [
+            "tools",
+            "eu-endpoint"
+          ],
+          "context_window": 1048576,
+          "provider_upstream": "Mistral AI",
+          "canonical_id": "mistral-5-flash"
+        },
+        {
           "name": "qwen3.6-27b",
           "type": "vision",
           "currency": "USD",
@@ -10577,27 +10666,6 @@
           "provider_upstream": "Tensorix, GreenPT",
           "canonical_id": "minimax-m2-5",
           "size_b": 228.7,
-          "size_source": "hf-total",
-          "hf_private": false
-        },
-        {
-          "name": "minimax-m3.1-flash",
-          "type": "vision",
-          "currency": "USD",
-          "input_price_per_1m": 0.3,
-          "output_price_per_1m": 1.2,
-          "display_name": "MiniMax M3.1 Flash",
-          "capabilities": [
-            "vision",
-            "tools",
-            "reasoning",
-            "eu-endpoint"
-          ],
-          "context_window": 1000000,
-          "hf_id": "MiniMaxAI/MiniMax-M3.1-Flash",
-          "provider_upstream": "Tensorix",
-          "canonical_id": "minimax-m3-1-flash",
-          "size_b": 220.5,
           "size_source": "hf-total",
           "hf_private": false
         },
@@ -10808,7 +10876,7 @@
           "display_name": "Devstral 2 123B Instruct",
           "context_window": 200000,
           "hf_id": "mistralai/Devstral-2-123B-Instruct-2512",
-          "provider_upstream": "AWS Bedrock, Nebul",
+          "provider_upstream": "AWS Bedrock",
           "size_b": 123,
           "canonical_id": "devstral-2-123b",
           "hf_private": false,
@@ -10833,6 +10901,47 @@
           "hf_private": false
         },
         {
+          "name": "deepseek-v4-pro-0813",
+          "type": "chat",
+          "currency": "USD",
+          "input_price_per_1m": 0.5,
+          "output_price_per_1m": 1.5,
+          "display_name": "DeepSeek V4 Pro 0813",
+          "capabilities": [
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "context_window": 1048576,
+          "hf_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+          "provider_upstream": "Tensorix",
+          "canonical_id": "deepseek-pro",
+          "size_b": 1650.5,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
+          "name": "minimax-m3.1-flash",
+          "type": "vision",
+          "currency": "USD",
+          "input_price_per_1m": 0.5,
+          "output_price_per_1m": 1.5,
+          "display_name": "MiniMax M3.1 Flash",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "context_window": 1000000,
+          "hf_id": "MiniMaxAI/MiniMax-M3.1-Flash",
+          "provider_upstream": "Tensorix",
+          "canonical_id": "minimax-m3-1-flash",
+          "size_b": 220.5,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
           "name": "glm-5.3",
           "type": "chat",
           "currency": "USD",
@@ -10846,7 +10955,7 @@
           ],
           "context_window": 1048576,
           "hf_id": "zai-org/GLM-5.3",
-          "provider_upstream": "AKI.IO, Tensorix, Entrim, Melious, Nebul, Lyceum Technology GmbH, Sference, Scaleway, GreenPT, Hetzner, Regolo, Inceptron",
+          "provider_upstream": "AKI.IO, Tensorix, Entrim, Melious, Inceptron, Nebul, Lyceum Technology GmbH, Sference, Scaleway, GreenPT, Hetzner, Regolo",
           "canonical_id": "glm-5-3",
           "size_b": 753.3,
           "size_source": "hf-total",
@@ -10872,26 +10981,6 @@
           "size_b": 122,
           "canonical_id": "qwen3-5-122b-a10b",
           "hf_private": false
-        },
-        {
-          "name": "magistral-small",
-          "type": "vision",
-          "currency": "USD",
-          "input_price_per_1m": 0.55,
-          "output_price_per_1m": 1.65,
-          "display_name": "Magistral Small 1.2",
-          "capabilities": [
-            "vision",
-            "tools",
-            "eu-endpoint"
-          ],
-          "context_window": 262144,
-          "provider_upstream": "Mistral AI",
-          "canonical_id": "magistral-small",
-          "hf_id": "mistralai/Magistral-Small-2506",
-          "hf_private": false,
-          "size_b": 23.6,
-          "size_source": "hf-total"
         },
         {
           "name": "mistral-large-3",
@@ -11317,7 +11406,7 @@
           ],
           "context_window": 180000,
           "hf_id": "mistralai/Mistral-Medium-3.5-128B",
-          "provider_upstream": "Scaleway, GreenPT",
+          "provider_upstream": "Mistral AI, Scaleway, GreenPT",
           "size_b": 128,
           "canonical_id": "mistral-medium-3-5",
           "hf_private": false
@@ -11503,22 +11592,6 @@
           "hf_private": false
         },
         {
-          "name": "mistral-medium-3.1",
-          "type": "vision",
-          "currency": "USD",
-          "input_price_per_1m": 1.65,
-          "output_price_per_1m": 8.25,
-          "display_name": "Mistral Medium 3.1",
-          "capabilities": [
-            "vision",
-            "tools",
-            "eu-endpoint"
-          ],
-          "context_window": 131072,
-          "provider_upstream": "Mistral AI",
-          "canonical_id": "mistral-medium-3-1"
-        },
-        {
           "name": "kimi-k3.1-pro",
           "type": "vision",
           "currency": "EUR",
@@ -11540,6 +11613,26 @@
           "hf_private": false
         },
         {
+          "name": "qwen3.8-2.4t-a95b",
+          "type": "chat",
+          "currency": "USD",
+          "input_price_per_1m": 1.75,
+          "output_price_per_1m": 4.5,
+          "display_name": "Qwen3.8 2.4T A95B",
+          "capabilities": [
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "context_window": 262144,
+          "hf_id": "Qwen/Qwen3.8-2.4T-A95B",
+          "provider_upstream": "Tensorix",
+          "canonical_id": "qwen3-8-2-4t-a95b",
+          "size_b": 2446.2,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
           "name": "deepseek-v4-pro",
           "type": "chat",
           "currency": "USD",
@@ -11557,26 +11650,6 @@
           "size_b": 861.6,
           "size_source": "hf-total",
           "hf_id": "deepseek-ai/DeepSeek-V4-Pro",
-          "hf_private": false
-        },
-        {
-          "name": "deepseek-v4-pro-0813",
-          "type": "chat",
-          "currency": "USD",
-          "input_price_per_1m": 2,
-          "output_price_per_1m": 4,
-          "display_name": "DeepSeek V4 Pro 0813",
-          "capabilities": [
-            "tools",
-            "reasoning",
-            "eu-endpoint"
-          ],
-          "context_window": 1048576,
-          "hf_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-          "provider_upstream": "Tensorix",
-          "canonical_id": "deepseek-pro",
-          "size_b": 1650.5,
-          "size_source": "hf-total",
           "hf_private": false
         },
         {
@@ -11643,24 +11716,6 @@
           "canonical_id": "gpt-4-1"
         },
         {
-          "name": "magistral-medium",
-          "type": "vision",
-          "currency": "USD",
-          "input_price_per_1m": 2.2,
-          "output_price_per_1m": 5.5,
-          "display_name": "Magistral Medium 1.2",
-          "capabilities": [
-            "vision",
-            "tools",
-            "reasoning",
-            "eu-endpoint"
-          ],
-          "context_window": 262144,
-          "provider_upstream": "Mistral AI",
-          "canonical_id": "magistral-medium",
-          "hf_private": true
-        },
-        {
           "name": "claude-sonnet-5-5",
           "type": "vision",
           "currency": "USD",
@@ -11724,26 +11779,6 @@
           "context_window": 1050000,
           "provider_upstream": "Microsoft Foundry",
           "canonical_id": "gpt-6-1-sol"
-        },
-        {
-          "name": "qwen3.8-2.4t-a95b",
-          "type": "chat",
-          "currency": "USD",
-          "input_price_per_1m": 2.5,
-          "output_price_per_1m": 6,
-          "display_name": "Qwen3.8 2.4T A95B",
-          "capabilities": [
-            "tools",
-            "reasoning",
-            "eu-endpoint"
-          ],
-          "context_window": 262144,
-          "hf_id": "Qwen/Qwen3.8-2.4T-A95B",
-          "provider_upstream": "Tensorix",
-          "canonical_id": "qwen3-8-2-4t-a95b",
-          "size_b": 2446.2,
-          "size_source": "hf-total",
-          "hf_private": false
         },
         {
           "name": "gpt-4o",
@@ -11999,7 +12034,7 @@
           "canonical_id": "gpt-6-astra"
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:21.715Z"
+      "lastUpdated": "2026-12-18T11:43:53.086Z"
     },
     {
       "name": "HostYourAI",
@@ -13019,7 +13054,7 @@
           "cached_input_price_per_1m": 0.86
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:23.306Z"
+      "lastUpdated": "2026-12-18T11:43:54.009Z"
     },
     {
       "name": "Hetzner",
@@ -13109,7 +13144,7 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:24.252Z"
+      "lastUpdated": "2026-12-18T11:43:54.511Z"
     },
     {
       "name": "Regolo",
@@ -13281,7 +13316,7 @@
           "canonical_id": "glm5-3"
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:25.208Z"
+      "lastUpdated": "2026-12-18T11:43:55.280Z"
     },
     {
       "name": "TensorX",
@@ -13292,13 +13327,13 @@
       "eu_endpoints": true,
       "models": [
         {
-          "name": "qwen/qwen3-embedding-8b\n\t\t\t\t\t\t\tBF16",
+          "name": "qwen/qwen3-embedding-8b\n\t\t\t\t\t\t\tBF16\t\t\t\t\t\t\tEmbedding",
           "currency": "USD",
           "input_price_per_1m": 0.02,
           "type": "embedding",
           "output_price_per_1m": 0,
           "context_window": 40000,
-          "canonical_id": "qwen3-embedding-8b-bf16",
+          "canonical_id": "qwen3-embedding-8b-bf16-embedding",
           "hf_private": true
         },
         {
@@ -13316,6 +13351,15 @@
           ]
         },
         {
+          "name": "cloudflare/clef-flash\n\t\t\t\t\t\t\tBF16\t\t\t\t\t\t\tDecision",
+          "currency": "USD",
+          "input_price_per_1m": 0.09,
+          "type": "chat",
+          "output_price_per_1m": 0,
+          "context_window": 16000,
+          "canonical_id": "clef-flash-bf16-decision"
+        },
+        {
           "name": "z-ai/glm-5.3-flash\n\t\t\t\t\t\t\tFP8",
           "currency": "USD",
           "input_price_per_1m": 0.2,
@@ -13328,6 +13372,15 @@
           "cached_input_price_per_1m": 0.05,
           "context_window": 1048576,
           "canonical_id": "glm-5-3-flash-fp8"
+        },
+        {
+          "name": "cloudflare/clef\n\t\t\t\t\t\t\tBF16\t\t\t\t\t\t\tDecision",
+          "currency": "USD",
+          "input_price_per_1m": 0.24,
+          "type": "chat",
+          "output_price_per_1m": 0,
+          "context_window": 16000,
+          "canonical_id": "clef-bf16-decision"
         },
         {
           "name": "deepseek/deepseek-v4-flash-0731\n\t\t\t\t\t\t\tMXFP4",
@@ -13356,7 +13409,7 @@
           "canonical_id": "minimax-m3-1-flash-mxfp8"
         },
         {
-          "name": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "deepseek/deepseek-v4.1-flash-1214\n\t\t\t\t\t\t\tMXFP4",
           "currency": "USD",
           "input_price_per_1m": 0.33,
           "type": "chat",
@@ -13366,7 +13419,7 @@
           ],
           "cached_input_price_per_1m": 0.07,
           "context_window": 1048576,
-          "canonical_id": "deepseek-flash"
+          "canonical_id": "deepseek-flash-mxfp4"
         },
         {
           "name": "qwen/qwen3.8-27b\n\t\t\t\t\t\t\tFP8",
@@ -13455,7 +13508,7 @@
           "canonical_id": "kimi-k3-1-pro-mxfp4"
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:25.342Z"
+      "lastUpdated": "2026-12-18T11:43:55.562Z"
     },
     {
       "name": "Mistral AI",
@@ -13465,6 +13518,34 @@
       "gdpr_compliant": true,
       "eu_endpoints": true,
       "models": [
+        {
+          "name": "Mistral 5 Nano",
+          "type": "chat",
+          "currency": "USD",
+          "input_price_per_1m": 0.105,
+          "output_price_per_1m": 0.3,
+          "canonical_id": "mistral-5-nano",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ]
+        },
+        {
+          "name": "Mistral 5 Flash",
+          "type": "chat",
+          "currency": "USD",
+          "input_price_per_1m": 0.21,
+          "output_price_per_1m": 0.6,
+          "canonical_id": "mistral-5-flash",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ]
+        },
         {
           "name": "GLM-5.4",
           "type": "chat",
@@ -13739,7 +13820,7 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:28.221Z"
+      "lastUpdated": "2026-12-18T11:43:57.470Z"
     },
     {
       "name": "OpenRouter",
@@ -13882,25 +13963,8 @@
         {
           "name": "thinkingmachines/inkling-2-mini",
           "type": "vision",
-          "input_price_per_1m": 0.0241,
-          "output_price_per_1m": 0.0965,
-          "currency": "USD",
-          "hf_id": "thinkingmachines/Inkling-2-Mini",
-          "capabilities": [
-            "vision",
-            "tools",
-            "reasoning"
-          ],
-          "canonical_id": "inkling-2-mini",
-          "size_b": 26.4,
-          "size_source": "hf-total",
-          "hf_private": false
-        },
-        {
-          "name": "thinkingmachines/inkling-2-mini:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.0241,
-          "output_price_per_1m": 0.0965,
+          "input_price_per_1m": 0.0248,
+          "output_price_per_1m": 0.099,
           "currency": "USD",
           "hf_id": "thinkingmachines/Inkling-2-Mini",
           "capabilities": [
@@ -13916,7 +13980,7 @@
         {
           "name": "mistralai/mistral-nemo",
           "type": "chat",
-          "input_price_per_1m": 0.025,
+          "input_price_per_1m": 0.028,
           "output_price_per_1m": 0.03,
           "currency": "USD",
           "hf_id": "mistralai/Mistral-Nemo-Instruct-2407",
@@ -13928,23 +13992,6 @@
           "hf_validated_at": "2026-03-22T19:23:09.981Z",
           "hf_status": 200,
           "canonical_id": "mistral-nemo"
-        },
-        {
-          "name": "qwen/qwen4-35b-a3b:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.029,
-          "output_price_per_1m": 0.175,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen4-35B-A3B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 35,
-          "canonical_id": "qwen4-35b-a3b",
-          "hf_private": false
         },
         {
           "name": "openai/gpt-oss-120b:batch",
@@ -14019,25 +14066,8 @@
         {
           "name": "google/gemma-4-26b-a4b-it",
           "type": "vision",
-          "input_price_per_1m": 0.032,
-          "output_price_per_1m": 0.117,
-          "currency": "USD",
-          "hf_id": "google/gemma-4-26B-A4B-it",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 26,
-          "canonical_id": "gemma-4-26b-a4b",
-          "hf_private": false
-        },
-        {
-          "name": "google/gemma-4-26b-a4b-it:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.032,
-          "output_price_per_1m": 0.117,
+          "input_price_per_1m": 0.0329,
+          "output_price_per_1m": 0.1206,
           "currency": "USD",
           "hf_id": "google/gemma-4-26B-A4B-it",
           "capabilities": [
@@ -14054,7 +14084,7 @@
           "name": "deepseek/deepseek-v4.1-flash-1214",
           "type": "vision",
           "input_price_per_1m": 0.034,
-          "output_price_per_1m": 0.46,
+          "output_price_per_1m": 0.5,
           "currency": "USD",
           "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "capabilities": [
@@ -14071,7 +14101,7 @@
           "name": "~deepseek/deepseek-flash-latest",
           "type": "vision",
           "input_price_per_1m": 0.034,
-          "output_price_per_1m": 0.46,
+          "output_price_per_1m": 0.5,
           "currency": "USD",
           "capabilities": [
             "vision",
@@ -14149,6 +14179,23 @@
           "canonical_id": "nova-micro"
         },
         {
+          "name": "qwen/qwen4-35b-a3b:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.036,
+          "output_price_per_1m": 0.22,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen4-35B-A3B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 35,
+          "canonical_id": "qwen4-35b-a3b",
+          "hf_private": false
+        },
+        {
           "name": "deepseek/deepseek-v4.1-flash-1017",
           "type": "vision",
           "input_price_per_1m": 0.036,
@@ -14203,6 +14250,23 @@
             "files"
           ],
           "canonical_id": "extract"
+        },
+        {
+          "name": "google/gemma-4-26b-a4b-it:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.04,
+          "output_price_per_1m": 0.146,
+          "currency": "USD",
+          "hf_id": "google/gemma-4-26B-A4B-it",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 26,
+          "canonical_id": "gemma-4-26b-a4b",
+          "hf_private": false
         },
         {
           "name": "google/gemma-3-4b-it",
@@ -14524,6 +14588,37 @@
           "canonical_id": "llama-3-2-3b"
         },
         {
+          "name": "mistralai/mistral-5-nano",
+          "type": "vision",
+          "input_price_per_1m": 0.0525,
+          "output_price_per_1m": 0.15,
+          "currency": "USD",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "canonical_id": "mistral-5-nano"
+        },
+        {
+          "name": "thinkingmachines/inkling-2-mini:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.06,
+          "output_price_per_1m": 0.24,
+          "currency": "USD",
+          "hf_id": "thinkingmachines/Inkling-2-Mini",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "canonical_id": "inkling-2-mini",
+          "size_b": 26.4,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
           "name": "nvidia/nemotron-3.5-super-vl",
           "type": "vision",
           "input_price_per_1m": 0.06,
@@ -14553,23 +14648,6 @@
           ],
           "size_b": 8,
           "canonical_id": "granite-4-2-8b",
-          "hf_private": false
-        },
-        {
-          "name": "qwen/qwen3.8-27b:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.06,
-          "output_price_per_1m": 1.25,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen3.8-27B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 27,
-          "canonical_id": "qwen3-8-27b",
           "hf_private": false
         },
         {
@@ -14653,6 +14731,25 @@
           ],
           "hf_private": true,
           "canonical_id": "qwen3-5-flash-02-23"
+        },
+        {
+          "name": "qwen/qwen3.5-9b",
+          "type": "vision",
+          "input_price_per_1m": 0.066,
+          "output_price_per_1m": 0.097,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen3.5-9B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 9,
+          "hf_private": false,
+          "hf_validated_at": "2026-03-22T19:23:09.981Z",
+          "hf_status": 200,
+          "canonical_id": "qwen3-5-9b"
         },
         {
           "name": "z-ai/glm-5.3",
@@ -14818,6 +14915,23 @@
           "hf_private": false
         },
         {
+          "name": "qwen/qwen3.8-27b:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.075,
+          "output_price_per_1m": 1.56,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen3.8-27B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 27,
+          "canonical_id": "qwen3-8-27b",
+          "hf_private": false
+        },
+        {
           "name": "mistralai/mistral-small-2603:batch",
           "type": "vision",
           "input_price_per_1m": 0.075,
@@ -14881,25 +14995,6 @@
           "hf_validated_at": "2026-03-22T19:23:09.981Z",
           "hf_status": 200,
           "canonical_id": "mistral-small-3-2-24b"
-        },
-        {
-          "name": "qwen/qwen3.5-9b",
-          "type": "vision",
-          "input_price_per_1m": 0.0764,
-          "output_price_per_1m": 0.1117,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen3.5-9B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 9,
-          "hf_private": false,
-          "hf_validated_at": "2026-03-22T19:23:09.981Z",
-          "hf_status": 200,
-          "canonical_id": "qwen3-5-9b"
         },
         {
           "name": "liquid/lfm-3-1.7b",
@@ -15012,18 +15107,6 @@
           "canonical_id": "mythomax-l2-13b"
         },
         {
-          "name": "upstage/solar-pro-4-contributor",
-          "type": "chat",
-          "input_price_per_1m": 0.09,
-          "output_price_per_1m": 0.36,
-          "currency": "USD",
-          "capabilities": [
-            "tools",
-            "reasoning"
-          ],
-          "canonical_id": "solar-pro-4-contributor"
-        },
-        {
           "name": "minimax/minimax-m3.1-flash",
           "type": "vision",
           "input_price_per_1m": 0.09,
@@ -15093,24 +15176,7 @@
           "name": "google/gemma-4-31b-it",
           "type": "vision",
           "input_price_per_1m": 0.096,
-          "output_price_per_1m": 0.296,
-          "currency": "USD",
-          "hf_id": "google/gemma-4-31B-it",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 31,
-          "canonical_id": "gemma-4-31b",
-          "hf_private": false
-        },
-        {
-          "name": "google/gemma-4-31b-it:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.096,
-          "output_price_per_1m": 0.296,
+          "output_price_per_1m": 0.288,
           "currency": "USD",
           "hf_id": "google/gemma-4-31B-it",
           "capabilities": [
@@ -15411,6 +15477,20 @@
           "canonical_id": "llama-3-3-70b"
         },
         {
+          "name": "mistralai/mistral-5-flash",
+          "type": "vision",
+          "input_price_per_1m": 0.105,
+          "output_price_per_1m": 0.3,
+          "currency": "USD",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "canonical_id": "mistral-5-flash"
+        },
+        {
           "name": "inclusionai/lingsante-3.1-air-vl",
           "type": "vision",
           "input_price_per_1m": 0.12,
@@ -15425,6 +15505,23 @@
           "canonical_id": "lingsante-3-1-air-vl",
           "size_b": 124.8,
           "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
+          "name": "google/gemma-4-31b-it:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.12,
+          "output_price_per_1m": 0.37,
+          "currency": "USD",
+          "hf_id": "google/gemma-4-31B-it",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 31,
+          "canonical_id": "gemma-4-31b",
           "hf_private": false
         },
         {
@@ -15575,22 +15672,6 @@
           "hf_validated_at": "2026-03-22T19:23:09.981Z",
           "hf_status": 200,
           "canonical_id": "glm-4-5-air"
-        },
-        {
-          "name": "radixark/daisyrose-27b",
-          "type": "vision",
-          "input_price_per_1m": 0.15,
-          "output_price_per_1m": 1.875,
-          "currency": "USD",
-          "hf_id": "RadixArk/DaisyRose-27B",
-          "capabilities": [
-            "vision",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 27,
-          "canonical_id": "daisyrose-27b",
-          "hf_private": false
         },
         {
           "name": "thinkingmachines/inkling-2-small",
@@ -15828,42 +15909,6 @@
           "hf_private": false
         },
         {
-          "name": "qwen/qwen3.5-27b",
-          "type": "vision",
-          "input_price_per_1m": 0.18,
-          "output_price_per_1m": 1.5,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen3.5-27B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 27,
-          "hf_private": false,
-          "hf_validated_at": "2026-03-22T19:23:09.981Z",
-          "hf_status": 200,
-          "canonical_id": "qwen3-5-27b"
-        },
-        {
-          "name": "qwen/qwen3.5-27b:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.18,
-          "output_price_per_1m": 1.5,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen3.5-27B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 27,
-          "canonical_id": "qwen3-5-27b",
-          "hf_private": false
-        },
-        {
           "name": "meta-llama/llama-guard-4-12b",
           "type": "vision",
           "input_price_per_1m": 0.18,
@@ -15926,6 +15971,25 @@
           "canonical_id": "kimi"
         },
         {
+          "name": "qwen/qwen3.5-27b",
+          "type": "vision",
+          "input_price_per_1m": 0.195,
+          "output_price_per_1m": 1.56,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen3.5-27B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 27,
+          "hf_private": false,
+          "hf_validated_at": "2026-03-22T19:23:09.981Z",
+          "hf_status": 200,
+          "canonical_id": "qwen3-5-27b"
+        },
+        {
           "name": "qwen/qwen3-coder-flash",
           "type": "chat",
           "input_price_per_1m": 0.195,
@@ -15936,6 +16000,22 @@
           ],
           "hf_private": true,
           "canonical_id": "qwen3-coder-flash"
+        },
+        {
+          "name": "radixark/daisyrose-27b",
+          "type": "vision",
+          "input_price_per_1m": 0.2,
+          "output_price_per_1m": 2.5,
+          "currency": "USD",
+          "hf_id": "RadixArk/DaisyRose-27B",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 27,
+          "canonical_id": "daisyrose-27b",
+          "hf_private": false
         },
         {
           "name": "kt/midm-k-3.0-pro",
@@ -16140,6 +16220,23 @@
           "hf_private": false
         },
         {
+          "name": "qwen/qwen3.5-27b:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.225,
+          "output_price_per_1m": 1.88,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen3.5-27B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 27,
+          "canonical_id": "qwen3-5-27b",
+          "hf_private": false
+        },
+        {
           "name": "qwen/qwen3.7-plus:batch",
           "type": "vision",
           "input_price_per_1m": 0.23,
@@ -16184,40 +16281,6 @@
           ],
           "size_b": 30,
           "canonical_id": "muse-glimmer-30b",
-          "hf_private": false
-        },
-        {
-          "name": "qwen/qwen3.6-27b",
-          "type": "vision",
-          "input_price_per_1m": 0.249,
-          "output_price_per_1m": 2.43,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen3.6-27B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 27,
-          "canonical_id": "qwen3-6-27b",
-          "hf_private": false
-        },
-        {
-          "name": "qwen/qwen3.6-27b:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.249,
-          "output_price_per_1m": 2.43,
-          "currency": "USD",
-          "hf_id": "Qwen/Qwen3.6-27B",
-          "capabilities": [
-            "vision",
-            "video",
-            "tools",
-            "reasoning"
-          ],
-          "size_b": 27,
-          "canonical_id": "qwen3-6-27b",
           "hf_private": false
         },
         {
@@ -16629,19 +16692,6 @@
           "hf_private": false
         },
         {
-          "name": "~deepseek/deepseek-flash-latest:tee",
-          "type": "vision",
-          "input_price_per_1m": 0.3,
-          "output_price_per_1m": 1.2,
-          "currency": "USD",
-          "capabilities": [
-            "vision",
-            "tools",
-            "reasoning"
-          ],
-          "canonical_id": "deepseek-flash"
-        },
-        {
           "name": "google/gemini-3.5-flash-lite",
           "type": "vision",
           "input_price_per_1m": 0.3,
@@ -16673,6 +16723,23 @@
             "reasoning"
           ],
           "canonical_id": "qwen3-5-plus-20260420"
+        },
+        {
+          "name": "qwen/qwen3.6-27b",
+          "type": "vision",
+          "input_price_per_1m": 0.3,
+          "output_price_per_1m": 3.2,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen3.6-27B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 27,
+          "canonical_id": "qwen3-6-27b",
+          "hf_private": false
         },
         {
           "name": "minimax/minimax-m2.5",
@@ -16768,6 +16835,23 @@
           "hf_validated_at": "2026-03-22T19:23:09.981Z",
           "hf_status": 200,
           "canonical_id": "qwen3-coder"
+        },
+        {
+          "name": "qwen/qwen3.6-27b:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.31,
+          "output_price_per_1m": 3.04,
+          "currency": "USD",
+          "hf_id": "Qwen/Qwen3.6-27B",
+          "capabilities": [
+            "vision",
+            "video",
+            "tools",
+            "reasoning"
+          ],
+          "size_b": 27,
+          "canonical_id": "qwen3-6-27b",
+          "hf_private": false
         },
         {
           "name": "qwen/qwen3.7-plus",
@@ -17035,14 +17119,6 @@
           "hf_validated_at": "2026-03-22T19:23:09.981Z",
           "hf_status": 200,
           "canonical_id": "glm-4-7"
-        },
-        {
-          "name": "morph/morph-v3-fast:batch",
-          "type": "chat",
-          "input_price_per_1m": 0.4,
-          "output_price_per_1m": 0.6,
-          "currency": "USD",
-          "canonical_id": "morph-fast"
         },
         {
           "name": "openai/gpt-4.1-mini",
@@ -17374,6 +17450,23 @@
           "hf_private": false
         },
         {
+          "name": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.6,
+          "output_price_per_1m": 1.45,
+          "currency": "USD",
+          "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "canonical_id": "deepseek-flash",
+          "size_b": 763.2,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
           "name": "elorian/glimpse",
           "type": "vision",
           "input_price_per_1m": 0.6,
@@ -17386,6 +17479,19 @@
             "reasoning"
           ],
           "canonical_id": "glimpse"
+        },
+        {
+          "name": "~deepseek/deepseek-flash-latest:tee",
+          "type": "vision",
+          "input_price_per_1m": 0.6,
+          "output_price_per_1m": 1.45,
+          "currency": "USD",
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "canonical_id": "deepseek-flash"
         },
         {
           "name": "moonshotai/kimi-k2.7-code",
@@ -17501,39 +17607,6 @@
           "hf_validated_at": "2026-03-22T19:23:09.981Z",
           "hf_status": 200,
           "canonical_id": "glm-4-5"
-        },
-        {
-          "name": "amazon/ergo-1.0",
-          "type": "chat",
-          "input_price_per_1m": 0.6375,
-          "output_price_per_1m": 1.9875,
-          "currency": "USD",
-          "hf_id": "Amazon-FMR/Ergo",
-          "capabilities": [
-            "tools",
-            "reasoning",
-            "eu-endpoint"
-          ],
-          "canonical_id": "ergo-1-0",
-          "size_b": 1105.6,
-          "size_source": "hf-total",
-          "hf_private": false
-        },
-        {
-          "name": "amazon/ergo-1.0:tee",
-          "type": "chat",
-          "input_price_per_1m": 0.6375,
-          "output_price_per_1m": 1.9875,
-          "currency": "USD",
-          "hf_id": "Amazon-FMR/Ergo",
-          "capabilities": [
-            "tools",
-            "reasoning"
-          ],
-          "canonical_id": "ergo-1-0",
-          "size_b": 1105.6,
-          "size_source": "hf-total",
-          "hf_private": false
         },
         {
           "name": "google/gemma-2-27b-it",
@@ -17771,6 +17844,23 @@
           "canonical_id": "gpt-5-4-mini"
         },
         {
+          "name": "amazon/ergo-1.0",
+          "type": "chat",
+          "input_price_per_1m": 0.78,
+          "output_price_per_1m": 2.34,
+          "currency": "USD",
+          "hf_id": "Amazon-FMR/Ergo",
+          "capabilities": [
+            "tools",
+            "reasoning",
+            "eu-endpoint"
+          ],
+          "canonical_id": "ergo-1-0",
+          "size_b": 1105.6,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
           "name": "minimax/minimax-m4",
           "type": "vision",
           "input_price_per_1m": 0.8,
@@ -17847,6 +17937,22 @@
           ],
           "hf_private": true,
           "canonical_id": "nova-pro"
+        },
+        {
+          "name": "amazon/ergo-1.0:tee",
+          "type": "chat",
+          "input_price_per_1m": 0.85,
+          "output_price_per_1m": 2.65,
+          "currency": "USD",
+          "hf_id": "Amazon-FMR/Ergo",
+          "capabilities": [
+            "tools",
+            "reasoning"
+          ],
+          "canonical_id": "ergo-1-0",
+          "size_b": 1105.6,
+          "size_source": "hf-total",
+          "hf_private": false
         },
         {
           "name": "relace/relace-apply-3",
@@ -20383,7 +20489,7 @@
           "hf_private": false
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:26.839Z"
+      "lastUpdated": "2026-12-18T11:43:56.816Z"
     },
     {
       "name": "Groq",
@@ -20510,7 +20616,7 @@
           "context_window": 4000
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:28.518Z"
+      "lastUpdated": "2026-12-18T11:43:57.708Z"
     },
     {
       "name": "Black Forest Labs",
@@ -20662,7 +20768,7 @@
           "canonical_id": "outpainting"
         }
       ],
-      "lastUpdated": "2026-12-17T12:02:31.442Z"
+      "lastUpdated": "2026-12-18T11:43:59.576Z"
     }
   ]
 }
