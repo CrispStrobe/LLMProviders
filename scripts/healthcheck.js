@@ -52,6 +52,8 @@ const CHECKS = [
   { key: 'hetzner',           min: 2,   keyEnv: null },
   { key: 'regolo',            min: 6,   keyEnv: null },
   { key: 'tensorx',           min: 6,   keyEnv: null },
+  // Small catalog: 4 models, one of them retiring on 2027-01-15.
+  { key: 'verda',             min: 2,   keyEnv: null },
   { key: 'requesty',          min: 40,  keyEnv: null },
   { key: 'openrouter',        min: 80,  keyEnv: null },
 ];

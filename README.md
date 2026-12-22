@@ -31,6 +31,7 @@ Compare pricing, capabilities, and benchmark scores across LLM providers — wit
 | Hetzner | EU 🇩🇪 | Hetzner Inference API; own German data centres, zero retention, cached-input prices |
 | Regolo | EU 🇮🇹 | Seeweb S.r.l.; Italian data centres, pay-per-token or flat-rate plans (see below) |
 | TensorX | EU 🇮🇪 | TensorX Ltd, Dublin; GPUs in Helsinki and Dublin, cached-input prices |
+| Verda | EU 🇫🇮 | Formerly DataCrunch, Helsinki; own EU data centres, cached-input prices, inference service in preview |
 | Mistral AI | EU 🇫🇷 | GDPR-compliant |
 | Black Forest Labs | EU 🇩🇪 | FLUX image models |
 | OpenRouter | US | Aggregator, 400+ models public |
@@ -59,6 +60,10 @@ Things the numbers alone do not tell you, worth knowing before choosing on price
 - **TensorX hosts in the EU, but has US-owned sub-processors** (AWS
   eu-west-1, Cloudflare, Stripe). GPU hosting itself is Verda (Helsinki) and
   Digital Realty (Dublin). Read its DPA before treating it as sovereign.
+- **Verda's prices include temporary offers.** The table stores the price billed
+  now, not the struck-through "usual price". In December 2026 both DeepSeek
+  V4.1 Flash versions are 75% off ($0.075 instead of $0.30 input) and Kimi K3.1
+  Pro is 5% off. The daily update follows when an offer ends.
 - **Regolo's prompt cache is fast, not cheap.** Regolo caches prompt prefixes
   (much lower latency on repeated context) but publishes no cached-input
   price: cached tokens are billed, and count against plan pools, like any
@@ -84,6 +89,7 @@ output), costs at list prices:
 | Provider | Cached input /1M | That month |
 |---|---|---|
 | Nebius (`-fast`, eu-south1) | $0.012 | ~$51 |
+| Verda (usual price; 75% off in December 2026) | $0.012 | ~$35 (~$9 with the offer) |
 | TensorX | $0.13 | ~$230 |
 | Scaleway | €0.12 | ~€219 |
 | Regolo (no cache price) | billed as input | ~€733 |
@@ -154,6 +160,7 @@ npm run fetch:hostyourai    # HostYourAI
 npm run fetch:hetzner       # Hetzner
 npm run fetch:regolo        # Regolo
 npm run fetch:tensorx       # TensorX
+npm run fetch:verda         # Verda
 npm run fetch:openrouter    # OpenRouter
 npm run fetch:requesty      # Requesty
 npm run fetch:nebius        # Nebius

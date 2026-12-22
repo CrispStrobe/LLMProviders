@@ -21,6 +21,7 @@ const FETCHER_MODULES = {
   hetzner: require('./providers/hetzner'),
   regolo: require('./providers/regolo'),
   tensorx: require('./providers/tensorx'),
+  verda: require('./providers/verda'),
   openrouter: require('./providers/openrouter'),
   requesty: require('./providers/requesty'),
   nebius: require('./providers/nebius'),

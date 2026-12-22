@@ -13687,6 +13687,100 @@
       "lastUpdated": "2026-12-22T13:25:36.274Z"
     },
     {
+      "name": "Verda",
+      "url": "https://verda.com/pricing",
+      "headquarters": "Finland",
+      "region": "EU",
+      "gdpr_compliant": true,
+      "eu_endpoints": true,
+      "models": [
+        {
+          "name": "DeepSeek V4.1 Flash 1017",
+          "type": "vision",
+          "currency": "USD",
+          "input_price_per_1m": 0.075,
+          "output_price_per_1m": 0.3,
+          "cached_input_price_per_1m": 0.003,
+          "context_window": 1048576,
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "processing_regions": [
+            "DE"
+          ],
+          "canonical_id": "deepseek-flash",
+          "size_b": 763.2,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1214",
+          "type": "vision",
+          "currency": "USD",
+          "input_price_per_1m": 0.075,
+          "output_price_per_1m": 0.3,
+          "cached_input_price_per_1m": 0.003,
+          "context_window": 1048576,
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "processing_regions": [
+            "DE"
+          ],
+          "canonical_id": "deepseek-flash",
+          "size_b": 763.2,
+          "size_source": "hf-total",
+          "hf_private": false
+        },
+        {
+          "name": "GLM 5.4",
+          "type": "vision",
+          "currency": "USD",
+          "input_price_per_1m": 1.4,
+          "output_price_per_1m": 4.4,
+          "cached_input_price_per_1m": 0.26,
+          "context_window": 1048576,
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "hf_id": "zai-org/GLM-5.4",
+          "hf_private": false,
+          "canonical_id": "glm-5-4"
+        },
+        {
+          "name": "Kimi K3.1 Pro",
+          "type": "vision",
+          "currency": "USD",
+          "input_price_per_1m": 1.9,
+          "output_price_per_1m": 9.5,
+          "cached_input_price_per_1m": 0.19,
+          "context_window": 1048576,
+          "capabilities": [
+            "vision",
+            "tools",
+            "reasoning"
+          ],
+          "hf_id": "moonshotai/Kimi-K3.1-Pro",
+          "processing_regions": [
+            "DE"
+          ],
+          "canonical_id": "kimi-k3-1-pro",
+          "size_b": 2780.1,
+          "size_source": "hf-total",
+          "hf_private": false
+        }
+      ],
+      "lastUpdated": "2026-12-22T13:25:55.716Z"
+    },
+    {
       "name": "Mistral AI",
       "url": "https://mistral.ai/en/pricing",
       "headquarters": "France",
